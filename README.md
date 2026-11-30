@@ -2,7 +2,7 @@
 
 | 전체 공고 | 신규 | 마감 임박 | 웹 대시보드 |
 | :---: | :---: | :---: | :---: |
-| **1,396건** | **11건** | **160건** | [웹 대시보드 열기](https://seungwooooooo.github.io/vuln-jobs/) |
+| **1,360건** | **11건** | **150건** | [웹 대시보드 열기](https://seungwooooooo.github.io/vuln-jobs/) |
 
 > TITLE_ONLY 19건 포함
 
@@ -44,9 +44,7 @@
 
 | 기업명 | 공고 제목 | 플랫폼 | 마감일 | 링크 |
 | :--- | :--- | :---: | :---: | :---: |
-| **LIG Defense&Aerospace** | LIG D&A 사이버보안 | `리멤버` | `2026-11-29` | [상세보기](https://career.rememberapp.co.kr/job/posting/332496) |
-| **(주)그린에스씨에이** | 산업제어시스템 보안 엔지니어 모집공고 | `사람인` | `2026-11-29` | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55630242) |
-| **골프존** | 보안 취약점 진단 담당자 채용 | `캐치` | `2026-11-29` | [상세보기](https://www.catch.co.kr/NCS/RecruitInfoDetails/571962) |
+| **(주)골프존** | 보안 취약점 진단 담당자 | `잡다` | `2026-11-30` | [상세보기](https://www.jobda.im) |
 | **테크에이스** | Cloud Technical Architect - Security &... | `원티드` | `2026-11-30` | [상세보기](https://www.wanted.co.kr/wd/393974) |
 | **신한DS** | 통합보안관제(야간) 경력직 수시채용 | `잡코리아` | `2026-11-30` | [상세보기](https://www.jobkorea.co.kr/Recruit/GI_Read/50258803) |
 | **(주)래브라도랩스** | [래브라도랩스] 공급망 보안솔루션 사업 PM | `리멤버` | `2026-11-30` | [상세보기](https://career.rememberapp.co.kr/job/posting/347882) |
@@ -59,3 +57,5 @@
 | **인피니티익스체인지코리아** | 정보보호담당자 | `원티드` | `2026-11-30` | [상세보기](https://www.wanted.co.kr/wd/355814) |
 | **부드러운돌멩이** | 전자금융 정보보안전문가 (3년~10년) | `원티드` | `2026-11-30` | [상세보기](https://www.wanted.co.kr/wd/371674) |
 | **(주)한텍시스템** | [한텍시스템]IT인프라시스템,보안 엔지니어 신입/경력 모집 | `사람인` | `2026-11-30` | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55171252) |
+| **(주)이글루코퍼레이션** | [기술지원센터] 보안솔루션 기술지원 엔지니어 채용 | `사람인` | `2026-11-30` | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55351499) |
+| **(주)에스더블유엠** | [채용] SWM에서 정보보안 경력자를 모십니다. | `사람인` | `2026-11-30` | [상세보기](https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55259969) |
