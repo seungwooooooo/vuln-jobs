@@ -2,77 +2,77 @@
 
 | 전체 공고 | 신규 | 마감 임박 | 웹 대시보드 |
 | :---: | :---: | :---: | :---: |
-| **1,371건** | **154건** | **77건** | [웹 대시보드 열기](https://seungwooooooo.github.io/vuln-jobs/) |
+| **1,581건** | **254건** | **86건** | [웹 대시보드 열기](https://seungwooooooo.github.io/vuln-jobs/) |
 
-> TITLE_ONLY 17건 포함
+> TITLE_ONLY 11건 포함
 
 ---
 
 ## 🎯 핵심 취약점 진단 추천 공고
 
-### [엔씨소프트] [계약직] 보안 취약점 분석(모의해킹) 담당자 모집(육아휴직 대체)
-- **플랫폼**: `Velopers` | **경력**: 미확인 | **지역**: 본문 참조 | **마감**: `상시채용`
-- 👉 **[공고 바로가기](https://velopers.kr/jobs/52917)**
+### [(주)씨제이이엔엠] [CJ ENM] Security Engineer (취약점 진단·모의해킹·AI 보안)
+- **플랫폼**: `사람인` | **경력**: 경력5년↑ | **지역**: 서울 마포구 | **마감**: `2026-12-15`
+- 👉 **[공고 바로가기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55714508)**
 
-### [(주)파도] 보안기술연구팀(취약점 분석) 모집
-- **플랫폼**: `사람인` | **경력**: 경력무관 | **지역**: 서울 양천구 | **마감**: `2026-12-15`
-- 👉 **[공고 바로가기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55306271)**
+### [(주)엔씨] [계약직] 보안 취약점 분석(모의해킹) 담당자 모집(육아휴직 대체)
+- **플랫폼**: `인크루트` | **경력**: 신입 | **지역**: 경기 성남시 | **마감**: `2026-12-20`
+- 👉 **[공고 바로가기](https://job.incruit.com/jobdb_info/jobpost.asp?job=2611300004501)**
 
-### [(주)에이치알글로벌네트워크] s[ 중소/정보보안/구로구]sr 플랫폼개발자(취약점 분석)
-- **플랫폼**: `사람인` | **경력**: 경력 1~5년 | **지역**: 경기 성남시 분당구 | **마감**: `2026-12-16`
-- 👉 **[공고 바로가기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55591993)**
+### [우아한형제들] 기술보안(SOC)
+- **플랫폼**: `직행(zighang)` | **경력**: 5년 이상 | **지역**: 기타 | **마감**: `상시채용`
+- 👉 **[공고 바로가기](https://zighang.com/recruitment/34c7881c-b4e3-440b-b530-837690f86ed9)**
 
-### [퍼스트두잇] [금융권] 오픈소스 관리 및 CVE 보안 취약점 대응 전문인력 모집 (TA/AA)
-- **플랫폼**: `잡코리아` | **경력**: 경력 8년 이상 | **지역**: 서울 중구 | **마감**: `2026-12-29`
-- 👉 **[공고 바로가기](https://www.jobkorea.co.kr/Recruit/GI_Read/50449998)**
+### [엔씨소프트] [NC][계약직] 보안 취약점 분석(모의해킹) 담당자 모집(육아휴직 대체)
+- **플랫폼**: `직행(zighang)` | **경력**: 경력무관 | **지역**: 경기 | **마감**: `2026-12-20`
+- 👉 **[공고 바로가기](https://zighang.com/recruitment/34fe113a-356d-4e24-8066-31900faea561)**
 
-### [테라시큐어] (주)테라시큐어 인프라 취약점 진단 경력 모집
-- **플랫폼**: `직행(zighang)` | **경력**: 1년 이상 | **지역**: 서울 | **마감**: `2027-01-18`
-- 👉 **[공고 바로가기](https://zighang.com/recruitment/8a4ea415-8e3f-4b94-abf4-c8ca6527597f)**
+### [삼성생명] 경력사원 채용(플랫폼, 자산운용, CPC, 경영지원, CISO) - 침투테스트 수행(모의해킹)
+- **플랫폼**: `직행(zighang)` | **경력**: 4년 이상 | **지역**: 서울 | **마감**: `2026-12-07`
+- 👉 **[공고 바로가기](https://zighang.com/recruitment/624bf4af-0873-4126-8ac3-65345dff5382)**
 
-### [한국조선해양(주)] [HD한국조선해양] 모의해킹(화이트해커)
-- **플랫폼**: `리멤버` | **경력**: 5년 이상 | **지역**: 경기 성남시 | **마감**: `2026-12-20`
-- 👉 **[공고 바로가기](https://career.rememberapp.co.kr/job/posting/357786)**
+### [CJ ENM] Security Engineer (취약점 진단/모의해킹/AI 보안)
+- **플랫폼**: `잡코리아` | **경력**: 경력 | **지역**: 서울 마포구 | **마감**: `상시채용`
+- 👉 **[공고 바로가기](https://www.jobkorea.co.kr/Recruit/GI_Read/50465725)**
 
-### [㈜티벨] [사당역근처]보안운영(모의해킹/취약점진단1, AWS클라우드 보안1) 2명
-- **플랫폼**: `잡코리아` | **경력**: 경력 4년 이상 | **지역**: 서울 강남구 서울 동작구 | **마감**: `2026-12-18`
-- 👉 **[공고 바로가기](https://www.jobkorea.co.kr/Recruit/GI_Read/50452650)**
+### [카카오엔터프라이즈] [정보보안실] 보안 취약점 진단 담당자 영입
+- **플랫폼**: `직행(zighang)` | **경력**: 3년 이상 | **지역**: 경기 | **마감**: `상시채용`
+- 👉 **[공고 바로가기](https://zighang.com/recruitment/a9cb9158-27c3-4c78-a0b7-8dbc4c37e1ef)**
 
-### [에이치디한국조선해양㈜] 2026년 제품보안 경력 채용 담당자 - 모의해킹(화이트해커)
-- **플랫폼**: `잡코리아` | **경력**: 경력 | **지역**: 경기 성남시 분당구 | **마감**: `2026-12-20`
-- 👉 **[공고 바로가기](https://www.jobkorea.co.kr/Recruit/GI_Read/50456686)**
+### [GS리테일] [정보보안부문] 보안전략운영팀 보안성 검토 담당 7년 이상
+- **플랫폼**: `직행(zighang)` | **경력**: 7~14년 | **지역**: 서울 | **마감**: `2026-12-01`
+- 👉 **[공고 바로가기](https://zighang.com/recruitment/39e27ce0-eccd-402a-a22a-adbfef8e8bac)**
 
 ---
 
-## 🔥 오늘 신규 등록 공고 (154건)
+## 🔥 오늘 신규 등록 공고 (254건)
 
 | 기업명 | 공고 제목 | 플랫폼 | 마감일 | 링크 |
 | :--- | :--- | :---: | :---: | :---: |
-| **엔씨소프트** | [계약직] 보안 취약점 분석(모의해킹) 담당자 모집(육아휴직 대체) | `Velopers` | 상시채용 | [상세보기](https://velopers.kr/jobs/52917) |
-| **아이지넷(보닥)** | [보닥] 정보보호 담당자 | `원티드` | 상시채용 | [상세보기](https://www.wanted.co.kr/wd/400876) |
-| **(주)씨드젠** | [신입/경력]정보보호 및 개인정보보호 컨설턴트 채용 | `사람인` | 2026-12-30 | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55708785) |
-| **(주)써니즈** | [써니즈] 정보보안 컨설턴트(기술/관리) 경력 2년 이상 | `사람인` | 2026-12-11 | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55308558) |
-| **(주)린시큐어** | 2026년 정보보안컨설팅 신입 및 경력 모집 채용(기술/관리) | `사람인` | 상시채용 | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55707776) |
-| **(주)머스캣** | (개인)정보보호 컨설턴트(관리체계) 경력직 채용공고 | `사람인` | 2026-12-19 | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55620017) |
-| **(주)락코리아** | [락코리아] 전자금융 정보보호 운영 컨설턴트 (3~7년차) | `사람인` | 2026-12-26 | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55682284) |
-| **송암시스콤(주)** | 한전 정보보호시스템 개발/PM | `사람인` | 2026-12-02 | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55466354) |
-| **(주)투비파트너즈** | [중견그룹] 보안 엔지니어 (SIEM, 수석급, 12년 이상) | `사람인` | 2026-12-14 | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55699695) |
-| **(주)비에이블컨설팅그룹** | [대기업] 정보보호 (AI 정보보안) (대리,과장급) | `사람인` | 2026-12-13 | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55689614) |
-| **헌터스그룹(주)** | [여의도][중견IT 기업] 정보보호 컨설턴트 수행원(1년이상) | `사람인` | 2026-12-29 | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55699271) |
-| **(주)파도** | 보안기술연구팀(취약점 분석) 모집 | `사람인` | 2026-12-15 | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55306271) |
-| **(주)로카르비트** | (주)로카르비트 Offensive Security 컨설턴트 채용 | `사람인` | 2027-01-07 | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55515019) |
-| **티유브이슈드코리아(주)** | Cybersecurity Consultant / Penetration... | `사람인` | 2026-12-06 | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55689089) |
-| **(주)크로스이엔에프** | 정보 보안 Information Security & Privacy | `사람인` | 상시채용 | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55333043) |
-| **(주)모니터랩** | [코스닥 상장] 정보보호 제품 인증 담당자 채용 | `사람인` | 2026-12-16 | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55585806) |
-| **(주)오리엔트** | [오리엔트그룹] 전산팀 정보보안 담당자 채용 | `사람인` | 2026-12-26 | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55682041) |
-| **삼일회계법인** | [삼일회계법인] RA본부 Trust팀 경력직 채용  - Cyberse... | `사람인` | 상시채용 | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55535795) |
-| **(주)비비파트너스** | [정보보안 담당] / AI 기반의 헬스케어 바이오 혁신기업 | `사람인` | 2026-12-15 | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55700461) |
-| **(주)코리아휴먼리소시스** | 외국계 금융기관 IT Security & Network Adminis... | `사람인` | 2026-12-30 | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55700256) |
-| **(주)네오티스** | 여의도 H카드 정보보안 보안관제 인재 채용(경력) | `사람인` | 2026-12-05 | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55492634) |
-| **베스트네트워크㈜** | 49. Cyber Security Manager [글로벌 탑티어 럭셔... | `사람인` | 2026-12-15 | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55700713) |
-| **(주)성주디앤디** | [MCM Korea]Cybersecurity Specialist (경... | `사람인` | 2026-12-12 | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55648733) |
-| **킴벌리** | Cybersecurity Compliance 담당- 유명 외국계 기업 | `사람인` | 2026-12-02 | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55676083) |
-| **(주)한국 정보보호 경영연구소** | [한국정보보호경영영연구소] 정보보호컨설팅 직원 채용 | `사람인` | 2026-12-27 | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55691679) |
+| **삼정KPMG** | 정보보안팀 정보보안 운영 담당자(5년이상) | `원티드` | 상시채용 | [상세보기](https://www.wanted.co.kr/wd/401269) |
+| **뱅크샐러드** | [리더십] CISO (정보보호최고책임자) | `원티드` | 상시채용 | [상세보기](https://www.wanted.co.kr/wd/300209) |
+| **안랩블록체인컴퍼니** | 보안 관리자 | `원티드` | 상시채용 | [상세보기](https://www.wanted.co.kr/wd/265790) |
+| **(주)씨제이이엔엠** | [CJ ENM] Security Engineer (취약점 진단·모의해... | `사람인` | 2026-12-15 | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55714508) |
+| **(주)씨제이이엔엠** | [CJ ENM] Security Engineer(DevSecOps) | `사람인` | 2026-12-15 | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55715868) |
+| **(주)스카우트파트너스** | [Global 유명 브랜드] 정보보안 담당임원 | `사람인` | 2026-12-16 | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55721094) |
+| **(주)알테오젠** | (주)알테오젠 정보보안 담당자 모집 (~12/13, 대전 근무) | `사람인` | 2026-12-13 | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55721754) |
+| **베스트네트워크㈜** | 49. Cyber Security Manager [외국계 탑티어 럭셔... | `사람인` | 2026-12-16 | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55713922) |
+| **엔터웨이파트너스** | [대기업상장사]국내최고 이커머스그룹계열사-정보보안정책담당자 | `사람인` | 2026-12-16 | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55716744) |
+| **(주) 씨큐윈** | 네트워크 보안 엔지니어 (경력자) 모집 | `사람인` | 2026-12-31 | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55718230) |
+| **(주)오토노머스에이투지** | [정규직]IT정보보안팀 정보보안 관리 담당자 채용(평촌) | `사람인` | 상시채용 | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55715994) |
+| **(주)엔피코어** | (주)엔피코어 보안 엔지니어(XDR 탐지 룰 개발) 채용 공고입니다 | `사람인` | 2026-12-31 | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55716565) |
+| **마이스터정보기술(주)** | 금융권 정보보호 솔루션 운영 인력 모집 | `사람인` | 2027-01-30 | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55717626) |
+| **(주)디비아이엔씨** | [DB Inc.] 그룹관계사(DB손해보험) 보안 운영 (서버&네트워크) | `사람인` | 2026-12-31 | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55715372) |
+| **(주)엔씨** | [계약직] 보안 취약점 분석(모의해킹) 담당자 모집(육아휴직 대체) | `인크루트` | 2026-12-20 | [상세보기](https://job.incruit.com/jobdb_info/jobpost.asp?job=2611300004501) |
+| **베스트네트워크(주)** | 37. 정보보안 컴플라이언스 담당자 [글로벌  럭셔리 그룹] | `인크루트` | 상시채용 | [상세보기](https://job.incruit.com/jobdb_info/jobpost.asp?job=2612010003825) |
+| **현대자동차** | [통합보안] Mobility Security Engineer - 차량보안 | `현대자동차 채용관` | 2026-12-14 | [상세보기](https://talent.hyundai.com/apply/applyView.hc?recuCls=430&recuType=N2&recuYy=2026) |
+| **현대자동차** | [통합보안] Infra Security Engineer - Publi... | `현대자동차 채용관` | 2026-12-14 | [상세보기](https://talent.hyundai.com/apply/applyView.hc?recuCls=425&recuType=N2&recuYy=2026) |
+| **SK시그넷** | 전기차 충전기 소프트웨어(SW) 개발 및 보안 담당 (경력) | `SK 채용관` | 2027-02-28 | [상세보기](https://www.skcareers.com/Recruit/Detail/R262613) |
+| **티맵모빌리티** | 보안 기술 엔지니어 | `SK 채용관` | 2026-12-31 | [상세보기](https://www.skcareers.com/Recruit/Detail/R262516) |
+| **코드잇** | 보안 담당자 | `직행(zighang)` | 상시채용 | [상세보기](https://zighang.com/recruitment/8d770bcc-c69b-4b96-9fa6-b9411127f2b7) |
+| **팬딩** | 보안 담당자 | `직행(zighang)` | 2026-12-22 | [상세보기](https://zighang.com/recruitment/dae1e6b4-bc24-4915-9785-bb78655b2015) |
+| **에스비아이앤씨** | [서울-서초] IT 보안 클라우드 보안운영 | `직행(zighang)` | 2026-12-04 | [상세보기](https://zighang.com/recruitment/93e6d4b7-4452-4ecf-b0fa-1541ce87da35) |
+| **인포시즈** | 보안 솔루션 엔지니어 | `직행(zighang)` | 상시채용 | [상세보기](https://zighang.com/recruitment/937bec0b-137d-45d9-a864-83f7a12b2776) |
+| **오픈베이스** | 보안 솔루션 엔지니어 채용 | `직행(zighang)` | 2026-12-30 | [상세보기](https://zighang.com/recruitment/cd1119d8-84ed-45d7-89e7-cd100f4b50dd) |
 
 > 💡 *전체 신규 및 마감 임박 공고는 [모바일 웹 대시보드(index.html)](index.html)에서 실시간 검색으로 확인하실 수 있습니다.*
 
@@ -84,16 +84,16 @@
 | :--- | :--- | :---: | :---: | :---: |
 | **주식회사 티시스 아이티** | 2026년 (주)티시스아이티 보안관제(EDR) 경력사원 모집 | `잡코리아` | `2026-12-04` | [상세보기](https://www.jobkorea.co.kr/Recruit/GI_Read/50093196) |
 | **(주)서치브레인** | [외국계은행]  IT인프라/네트워크/정보보안 경력자 채용(과장-차장급) | `피플앤잡` | `2026-12-01` | [상세보기](https://www.peoplenjob.com/jobs/6310212) |
-| **갓루트** | 네트워크 보안 운영자 모집 | `사람인` | `2026-12-04` | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55203496) |
-| **임현진 헤드헌팅** | [코스닥상장 그룹사] 정보보안담당(성남 및 구미 근무) | `비즈니스피플` | `2026-12-03` | [상세보기](https://www.bzpp.co.kr/biz/businessDetailView/BR261103A00304) |
-| **지에스파워** | IT 보안 담당자 | `원티드` | `2026-12-03` | [상세보기](https://www.wanted.co.kr/wd/398653) |
-| **(주)에스지시큐리티컨설팅** | 문화체육관광부 정보보호 및 개인정보보호 담당자 채용 | `사람인` | `2026-12-02` | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55458701) |
-| **휴젤(주)** | [보안1팀] 정보보안 운영/개인정보보호 경력 | `사람인` | `2026-12-03` | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55472614) |
 | **지에스리테일(GS리테일)** | [정보보안부문] 보안전략운영팀 보안성 검토 담당 7년 이상 | `원티드` | `2026-12-01` | [상세보기](https://www.wanted.co.kr/wd/398962) |
-| **(주)케이시큐어** | [케이시큐어] 정보보호컨설팅 기술 진단 분야 | `사람인` | `2026-12-02` | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55458511) |
-| **(주)웨일시큐리티** | 관리체계 컨설턴트(정보보안 컨설팅) 신입 채용 | `사람인` | `2026-12-04` | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55480100) |
-| **갓루트** | [경력 무관] Offensive Security 컨설턴트 모집 | `사람인` | `2026-12-04` | [상세보기](https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55203483) |
+| **휴젤(주)** | [보안1팀] 정보보안 운영/개인정보보호 경력 | `사람인` | `2026-12-03` | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55472614) |
 | **(주)사이버텔브릿지** | [네트워크] [사내보안] 사내 보안담당자 경력직 채용 | `사람인` | `2026-12-02` | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55460499) |
-| **(주) 케인앤클루컨설팅** | 보안진단(취약점진단/보안성검토) 대리급 경력사원 모집 | `사람인` | `2026-12-03` | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55610681) |
-| **(주)유호스트** | 정보보안 보안관제 담당 채용(정규직/교대근무) | `사람인` | `2026-12-03` | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55557942) |
-| **한화자산운용(주)** | 경력직 채용_IT보안팀 (보안 엔지니어) | `인크루트` | `2026-12-04` | [상세보기](https://job.incruit.com/jobdb_info/jobpost.asp?job=2611200002758) |
+| **(주)유니코써치** | [의약제조업]정보보호팀장 | `리멤버` | `2026-12-04` | [상세보기](https://career.rememberapp.co.kr/job/posting/353942) |
+| **(주)진영정기** | ㈜진영정기 구매팀 정보보호·전산 담당자 채용 | `사람인` | `2026-12-02` | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55467391) |
+| **(주)현대퓨처넷** | 2027년 상반기 경력사원 채용(보안운영) | `사람인` | `2026-12-02` | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55619796) |
+| **(주) 케인앤클루컨설팅** | 보안관제(EDR) 대리~과(차)장급 경력사원 모집 | `사람인` | `2026-12-03` | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55610658) |
+| **(주)나일소프트** | 보안제품 기술지원 엔지니어(보안취약점/로그분석 )신입 & 경력 | `사람인` | `2026-12-04` | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55629182) |
+| **탑커리어인사이트** | 정보보호(기획,진단) /그룹 IT서비스기업 [대리~과장급] | `사람인` | `2026-12-04` | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55665461) |
+| **㈜현대퓨처넷** | 2027년 상반기 경력사원 채용(정보보안) - 모의해킹 | `잡코리아` | `2026-12-01` | [상세보기](https://www.jobkorea.co.kr/Recruit/GI_Read/50380819) |
+| **나우시큐리티** | 정보보안분야(진단컨설팅,보안솔루션엔지니어) 신입/경력 채용 | `잡코리아` | `2026-12-03` | [상세보기](https://www.jobkorea.co.kr/Recruit/GI_Read/50297413) |
+| **송암시스콤(주)** | 한전 정보보호시스템 개발/PM | `사람인` | `2026-12-02` | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55466354) |
+| **㈜한기술** | 정보보안 관제 / 모니터링 중급 기술자 | `잡코리아` | `2026-12-04` | [상세보기](https://www.jobkorea.co.kr/Recruit/GI_Read/50303248) |
