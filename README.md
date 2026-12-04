@@ -2,7 +2,7 @@
 
 | 전체 공고 | 신규 | 마감 임박 | 웹 대시보드 |
 | :---: | :---: | :---: | :---: |
-| **1,607건** | **57건** | **110건** | [웹 대시보드 열기](https://seungwooooooo.github.io/vuln-jobs/) |
+| **1,586건** | **57건** | **100건** | [웹 대시보드 열기](https://seungwooooooo.github.io/vuln-jobs/) |
 
 > TITLE_ONLY 69건 포함
 
@@ -71,17 +71,17 @@
 | 기업명 | 공고 제목 | 플랫폼 | 마감일 | 링크 |
 | :--- | :--- | :---: | :---: | :---: |
 | **LG유플러스** | [정보보안센터] 퍼블릭 클라우드 보안 경력채용 | `LG 채용관` | `2026-12-06` | [상세보기](https://careers.lg.com/apply/detail?id=1001513) |
-| **에스비아이앤씨** | [서울-서초] IT 보안 클라우드 보안운영 | `직행(zighang)` | `2026-12-04` | [상세보기](https://zighang.com/recruitment/93e6d4b7-4452-4ecf-b0fa-1541ce87da35) |
 | **안진회계법인** | T&T부문 정보보안 컨설팅 인턴 | `사람인` | `2026-12-05` | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55211113) |
-| **주식회사 티시스 아이티** | 2026년 (주)티시스아이티 보안관제(EDR) 경력사원 모집 | `잡코리아` | `2026-12-04` | [상세보기](https://www.jobkorea.co.kr/Recruit/GI_Read/50093196) |
 | **(주)아이엑스비** | [ICT 엔지니어] 네트워크 보안 분야 (신입직, 경력직) | `사람인` | `2026-12-07` | [상세보기](https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55233189) |
+| **푸본현대생명보험(주)** | 정보보안팀(보안 기획) | `리멤버` | `2026-12-08` | [상세보기](https://career.rememberapp.co.kr/job/posting/356718) |
 | **CJ올리브네트웍스(주)** | 클라우드 보안 엔지니어 | `리멤버` | `2026-12-07` | [상세보기](https://career.rememberapp.co.kr/job/posting/317891) |
-| **에스비아이앤씨** | [IT-보안] 경기 분당 보안운영 업무 | `직행(zighang)` | `2026-12-04` | [상세보기](https://zighang.com/recruitment/b233fe02-5e57-47dd-8447-0733573c5c6b) |
+| **푸본현대생명보험 (주)** | 정보보안팀 단기계약직 인재 모집 | `인크루트` | `2026-12-08` | [상세보기](https://job.incruit.com/jobdb_info/jobpost.asp?job=2611250000051) |
 | **코웍스정보기술(주)** | (정규직) 네트워크 보안 엔지니어 경력직 직원을 모십니다. | `사람인` | `2026-12-07` | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55241836) |
-| **(주)한국 정보보호 경영연구소** | [한국정보보호경영연구소] 보안솔루션 운영담당자 모집 | `사람인` | `2026-12-04` | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55677177) |
-| **(주)코리아인** | [금융사/여의도] IT정보보안 솔루션 기술지원 경력직 채용 | `사람인` | `2026-12-04` | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55564120) |
 | **퍼플아이오** | 정보보안 관리자(7년 이상) | `원티드` | `2026-12-06` | [상세보기](https://www.wanted.co.kr/wd/400115) |
 | **(주)맨파워써치** | 정보보안(팀장급) | `리멤버` | `2026-12-06` | [상세보기](https://career.rememberapp.co.kr/job/posting/357066) |
 | **(주)비즈테크온** | [LG CNS 자회사] 비즈테크온 사내 정보보안. 개인정보보호 담당 | `사람인` | `2026-12-05` | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55496069) |
-| **(주)케이맨파워** | [중견그룹] 정보보안 팀장 | `사람인` | `2026-12-04` | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55620458) |
 | **로이컨설팅(주)** | [글로벌 리딩 컨설팅펌] Cyber Security 컨설턴트 | `사람인` | `2026-12-06` | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55709137) |
+| **(재)삼성문화재단** | 경력사원 채용(AI·IT보안) | `사람인` | `2026-12-07` | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55665061) |
+| **삼성문화재단** | 경력사원 채용(개인정보보호) | `잡코리아` | `2026-12-07` | [상세보기](https://www.jobkorea.co.kr/Recruit/GI_Read/50432631) |
+| **삼성문화재단** | 경력사원 채용(개인정보보호, AI·IT보안) | `잡코리아` | `2026-12-07` | [상세보기](https://www.jobkorea.co.kr/Recruit/GI_Read/50432534) |
+| **리딩투자증권(주)** | [리딩투자증권] 정보보호 담당 채용 (계약직) | `리멤버` | `2026-12-06` | [상세보기](https://career.rememberapp.co.kr/job/posting/356395) |
