@@ -2,9 +2,9 @@
 
 | 전체 공고 | 신규 | 마감 임박 | 웹 대시보드 |
 | :---: | :---: | :---: | :---: |
-| **1,559건** | **48건** | **137건** | [웹 대시보드 열기](https://seungwooooooo.github.io/vuln-jobs/) |
+| **1,546건** | **45건** | **132건** | [웹 대시보드 열기](https://seungwooooooo.github.io/vuln-jobs/) |
 
-> 검증 1,539 · 미검증 20 (TITLE_ONLY 18건 포함)
+> 검증 1,528 · 미검증 18 (TITLE_ONLY 16건 포함)
 
 ---
 
@@ -32,13 +32,10 @@
 
 ---
 
-## 🔥 오늘 신규 등록 공고 (48건)
+## 🔥 오늘 신규 등록 공고 (45건)
 
 | 기업명 | 공고 제목 | 플랫폼 | 마감일 | 링크 |
 | :--- | :--- | :---: | :---: | :---: |
-| **SK텔레콤** | 보안탐지대응팀장 채용 | `Velopers` | 2026-12-31 | [상세보기](https://velopers.kr/jobs/56057) |
-| **가비아** | 보안 엔지니어 (SOC운영/정보보안) | `Velopers` | 2026-12-31 | [상세보기](https://velopers.kr/jobs/61274) |
-| **쿠팡** | Senior Staff Back-end Engineer (AI Sec... | `Velopers` | 상시채용 | [상세보기](https://velopers.kr/jobs/61938) |
 | **(주)지란지교에스앤씨** | (주)지란지교에스앤씨에서 취약점 진단·모의해킹 컨설턴트를 찾고 있어요 | `사람인` | 2027-02-12 | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55836872) |
 | **(주)비온에이치알** | 영어가능 CISO, CPO | `피플앤잡` | 2026-12-16 | [상세보기](https://www.peoplenjob.com/jobs/6335824) |
 | **(주)오리엔트정공** | (주)오리엔트정공에서 정보보안을 함께 이끌어갈 분을 찾고 있어요 | `사람인` | 2027-01-14 | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55841230) |
@@ -61,6 +58,9 @@
 | **동화기업(주)** | IT인프라 네트워크/정보보안 담당 | `리멤버` | 상시채용 | [상세보기](https://career.rememberapp.co.kr/job/posting/361148) |
 | **(주)세스코** | (주)세스코 네트워크 보안 엔지니어 채용 | `사람인` | 2026-12-30 | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55846718) |
 | **아주큐엠에스(주)** | 정보보안 담당 (책임급) | `사람인` | 2027-01-09 | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55530356) |
+| **대기업** | 유명헬스케어그룹 정보보호담당 | `잡코리아` | 2027-01-14 | [상세보기](https://www.jobkorea.co.kr/Recruit/GI_Read/50542211) |
+| **엘투비솔루션㈜** | [판교] 정보보호클러스터 사이버훈련장 교육 운영 지원 | `잡코리아` | 2027-01-15 | [상세보기](https://www.jobkorea.co.kr/Recruit/GI_Read/50542112) |
+| **LG유플러스** | [정보보안센터] 침해사고 예방 및 대응 경력채용 | `LG 채용관` | 2027-01-04 | [상세보기](https://careers.lg.com/apply/detail?id=1001518) |
 
 > 💡 *전체 신규 및 마감 임박 공고는 [모바일 웹 대시보드(index.html)](index.html)에서 실시간 검색으로 확인하실 수 있습니다.*
 
