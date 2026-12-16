@@ -2,9 +2,9 @@
 
 | 전체 공고 | 신규 | 마감 임박 | 웹 대시보드 |
 | :---: | :---: | :---: | :---: |
-| **1,562건** | **67건** | **125건** | [웹 대시보드 열기](https://seungwooooooo.github.io/vuln-jobs/) |
+| **1,564건** | **69건** | **125건** | [웹 대시보드 열기](https://seungwooooooo.github.io/vuln-jobs/) |
 
-> 검증 1,268 · 미검증 29 · 기타(간접 근거) 265 (TITLE_ONLY 28건 포함)
+> 검증 1,268 · 미검증 31 · 기타(간접 근거) 265 (TITLE_ONLY 30건 포함)
 
 ---
 
@@ -28,7 +28,7 @@
 
 ---
 
-## 🔥 오늘 신규 등록 공고 (67건)
+## 🔥 오늘 신규 등록 공고 (69건)
 
 | 기업명 | 공고 제목 | 플랫폼 | 마감일 | 링크 |
 | :--- | :--- | :---: | :---: | :---: |
@@ -47,7 +47,9 @@
 | **파인더갭㈜** | [경력] 취약점 대응 매니저(2년 이상) | `잡코리아` | 2026-12-25 | [상세보기](https://www.jobkorea.co.kr/Recruit/GI_Read/50454822) |
 | **아마존(Amazon)** | Colo Physical Security Architect, Colo... | `랠릿` | 상시채용 | [상세보기](https://www.rallit.com/positions/7884) |
 | **이스트소프트(ESTsoft)** | [ESTsecurity] 시스템 엔지니어 | `랠릿` | 상시채용 | [상세보기](https://www.rallit.com/positions/9633) |
+| **LG유플러스** | [정보보안센터] AI보안 담당자 경력채용 | `Velopers` | 2027-01-04 | [상세보기](https://velopers.kr/jobs/43826) |
 | **LG유플러스** | [정보보안센터] 사이버 보안 및 침해 대응 경력채용 | `LG 채용관` | 2027-01-04 | [상세보기](https://careers.lg.com/apply/detail?id=1002518) |
+| **LG유플러스** | [정보보안센터] 무선망 보안 엔지니어 신입(석/박사)/경력 채용 | `Velopers` | 2027-01-04 | [상세보기](https://velopers.kr/jobs/67407) |
 | **카카오** | 서비스보안 담당자 (경력) | `카카오 채용관` | 상시채용 | [상세보기](https://careers.kakao.com/jobs/P-14616) |
 | **에스비아이앤씨** | [IT-보안]보안운영 업무 | `직행(zighang)` | 2026-12-18 | [상세보기](https://zighang.com/recruitment/dac1d788-8927-4823-bd2f-9d8aef9353db) |
 | **롯데이노베이트** | [롯데이노베이트] 보안플랫폼팀 보안관제 PJT계약직 | `직행(zighang)` | 2026-12-20 | [상세보기](https://zighang.com/recruitment/4434cc8c-6559-4b0c-88d7-b83b73c8e5dd) |
@@ -55,8 +57,6 @@
 | **퍼솔코리아** | U [IT 정보보안&인증 담당자/ISMS] 명품C사 본사 | `피플앤잡` | 2027-01-15 | [상세보기](https://www.peoplenjob.com/jobs/6337968) |
 | **부릉** | 인프라·보안 운영 담당자 (신입~5년) | `랠릿` | 2026-12-31 | [상세보기](https://www.rallit.com/positions/9022) |
 | **빗썸** | Wallet Security Engineer (블록체인) | `랠릿` | 상시채용 | [상세보기](https://www.rallit.com/positions/9858) |
-| **(주)유호스트** | [자격증 지원] 정보보안/보안관제 담당 정규직 추가채용(교대) | `사람인` | 2027-01-06 | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55856073) |
-| **에브리존** | IT 보안 솔루션 고객 응대 및 지원(보안 서비스 관심 우대) | `직행(zighang)` | 2027-01-14 | [상세보기](https://zighang.com/recruitment/7cf71dab-ae49-44c4-b48c-3d837e3c9bb8) |
 
 > 💡 *전체 신규 및 마감 임박 공고는 [모바일 웹 대시보드(index.html)](index.html)에서 실시간 검색으로 확인하실 수 있습니다.*
 
