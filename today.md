@@ -18,46 +18,46 @@
 - **플랫폼**: 랠릿 | **경력**: 미확인 | **마감**: 상시채용
 - 🔗 [채용 페이지 바로가기](https://www.rallit.com/positions/10593)
 
-### 5. [파인더갭] 취약점 대응 매니저(2년 이상)
+### 5. [잉카인터넷] [Sales Group] 보안솔루션 영업
+- **플랫폼**: 랠릿 | **경력**: 미확인 | **마감**: 상시채용
+- 🔗 [채용 페이지 바로가기](https://www.rallit.com/positions/12818)
+
+### 6. [엔트로픽(Anthropic PBC)] Cybersecurity Sales Specialist
+- **플랫폼**: 랠릿 | **경력**: 미확인 | **마감**: 상시채용
+- 🔗 [채용 페이지 바로가기](https://www.rallit.com/positions/12828)
+
+### 7. [이스트소프트(ESTsoft)] [ESTsecurity] 기업 영업 담당자
+- **플랫폼**: 랠릿 | **경력**: 미확인 | **마감**: 상시채용
+- 🔗 [채용 페이지 바로가기](https://www.rallit.com/positions/12938)
+
+### 8. [인포시즈] Enterprise Account Executive — AI Security
+- **플랫폼**: 랠릿 | **경력**: 미확인 | **마감**: 상시채용
+- 🔗 [채용 페이지 바로가기](https://www.rallit.com/positions/12995)
+
+### 9. [인포시즈] Business Strategy & Development — AI Security
+- **플랫폼**: 랠릿 | **경력**: 미확인 | **마감**: 상시채용
+- 🔗 [채용 페이지 바로가기](https://www.rallit.com/positions/12997)
+
+### 10. [옥타코] IT·정보보안 해외영업(10년 이상)
+- **플랫폼**: 랠릿 | **경력**: 미확인 | **마감**: 상시채용
+- 🔗 [채용 페이지 바로가기](https://www.rallit.com/positions/13022)
+
+### 11. [슈프리마] 얼굴인식 보안 솔루션 Global Sales Manager
+- **플랫폼**: 랠릿 | **경력**: 미확인 | **마감**: 상시채용
+- 🔗 [채용 페이지 바로가기](https://www.rallit.com/positions/13045)
+
+### 12. [샌즈랩(SANDSLABInc.)] 보안솔루션 기술영업(프리세일즈)
+- **플랫폼**: 랠릿 | **경력**: 미확인 | **마감**: 상시채용
+- 🔗 [채용 페이지 바로가기](https://www.rallit.com/positions/13066)
+
+### 13. [파인더갭] 취약점 대응 매니저(2년 이상)
 - **플랫폼**: 랠릿 | **경력**: 미확인 | **마감**: 상시채용
 - 🔗 [채용 페이지 바로가기](https://www.rallit.com/positions/6610)
 
-### 6. [아마존(Amazon)] Colo Physical Security Architect, Colocation Regional Engineering
+### 14. [아마존(Amazon)] Colo Physical Security Architect, Colocation Regional Engineering
 - **플랫폼**: 랠릿 | **경력**: 미확인 | **마감**: 상시채용
 - 🔗 [채용 페이지 바로가기](https://www.rallit.com/positions/7884)
 
-### 7. [이스트소프트(ESTsoft)] [ESTsecurity] 시스템 엔지니어
+### 15. [이스트소프트(ESTsoft)] [ESTsecurity] 시스템 엔지니어
 - **플랫폼**: 랠릿 | **경력**: 미확인 | **마감**: 상시채용
 - 🔗 [채용 페이지 바로가기](https://www.rallit.com/positions/9633)
-
-### 8. [LG유플러스] [정보보안센터] 사이버 보안 및 침해 대응 경력채용
-- **플랫폼**: Velopers | **경력**: 미확인 | **마감**: 상시채용
-- 🔗 [채용 페이지 바로가기](https://velopers.kr/jobs/66551)
-
-### 9. [카카오] 서비스보안 담당자 (경력)
-- **플랫폼**: 카카오 채용관 | **경력**: 경력 미확인 | **마감**: 상시채용
-- 🔗 [채용 페이지 바로가기](https://careers.kakao.com/jobs/P-14616)
-
-### 10. [에스비아이앤씨] [IT-보안]보안운영 업무
-- **플랫폼**: 직행(zighang) | **경력**: 3년 이상 | **마감**: 2026-12-18
-- 🔗 [채용 페이지 바로가기](https://zighang.com/recruitment/dac1d788-8927-4823-bd2f-9d8aef9353db)
-
-### 11. [롯데이노베이트] [롯데이노베이트] 보안플랫폼팀 보안관제 PJT계약직
-- **플랫폼**: 직행(zighang) | **경력**: 2년 이상 | **마감**: 2026-12-20
-- 🔗 [채용 페이지 바로가기](https://zighang.com/recruitment/4434cc8c-6559-4b0c-88d7-b83b73c8e5dd)
-
-### 12. [(주)이노솔루텍] [긴급] 대전 공공기관 상주인력 모집(정보보안)
-- **플랫폼**: 사람인 | **경력**: 경력3년↑ | **마감**: 2027-01-15
-- 🔗 [채용 페이지 바로가기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55857071)
-
-### 13. [퍼솔코리아] U [IT 정보보안&인증 담당자/ISMS] 명품C사 본사
-- **플랫폼**: 피플앤잡 | **경력**: 경력 1~5년 | **마감**: 2027-01-15
-- 🔗 [채용 페이지 바로가기](https://www.peoplenjob.com/jobs/6337968)
-
-### 14. [부릉] 인프라·보안 운영 담당자 (신입~5년)
-- **플랫폼**: 랠릿 | **경력**: 경력 미확인 | **마감**: 2026-12-31
-- 🔗 [채용 페이지 바로가기](https://www.rallit.com/positions/9022)
-
-### 15. [빗썸] Wallet Security Engineer (블록체인)
-- **플랫폼**: 랠릿 | **경력**: 경력 미확인 | **마감**: 상시채용
-- 🔗 [채용 페이지 바로가기](https://www.rallit.com/positions/9858)

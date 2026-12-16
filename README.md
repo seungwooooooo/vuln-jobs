@@ -2,9 +2,9 @@
 
 | 전체 공고 | 신규 | 마감 임박 | 웹 대시보드 |
 | :---: | :---: | :---: | :---: |
-| **1,554건** | **59건** | **125건** | [웹 대시보드 열기](https://seungwooooooo.github.io/vuln-jobs/) |
+| **1,562건** | **67건** | **125건** | [웹 대시보드 열기](https://seungwooooooo.github.io/vuln-jobs/) |
 
-> 검증 1,268 · 미검증 21 · 기타(간접 근거) 265 (TITLE_ONLY 20건 포함)
+> 검증 1,268 · 미검증 29 · 기타(간접 근거) 265 (TITLE_ONLY 28건 포함)
 
 ---
 
@@ -28,7 +28,7 @@
 
 ---
 
-## 🔥 오늘 신규 등록 공고 (59건)
+## 🔥 오늘 신규 등록 공고 (67건)
 
 | 기업명 | 공고 제목 | 플랫폼 | 마감일 | 링크 |
 | :--- | :--- | :---: | :---: | :---: |
@@ -36,6 +36,14 @@
 | **체크멀** | 리눅스 보안 개발자(주니어) | `랠릿` | 상시채용 | [상세보기](https://www.rallit.com/positions/10342) |
 | **체크멀** | 윈도우 보안 개발자(처우20% UP / 시니어 / 8년이상) | `랠릿` | 상시채용 | [상세보기](https://www.rallit.com/positions/10592) |
 | **체크멀** | 리눅스 보안 개발자(처우20% UP / 시니어 / 8년이상) | `랠릿` | 상시채용 | [상세보기](https://www.rallit.com/positions/10593) |
+| **잉카인터넷** | [Sales Group] 보안솔루션 영업 | `랠릿` | 상시채용 | [상세보기](https://www.rallit.com/positions/12818) |
+| **엔트로픽(Anthropic PBC)** | Cybersecurity Sales Specialist | `랠릿` | 상시채용 | [상세보기](https://www.rallit.com/positions/12828) |
+| **이스트소프트(ESTsoft)** | [ESTsecurity] 기업 영업 담당자 | `랠릿` | 상시채용 | [상세보기](https://www.rallit.com/positions/12938) |
+| **인포시즈** | Enterprise Account Executive — AI Secu... | `랠릿` | 상시채용 | [상세보기](https://www.rallit.com/positions/12995) |
+| **인포시즈** | Business Strategy & Development — AI S... | `랠릿` | 상시채용 | [상세보기](https://www.rallit.com/positions/12997) |
+| **옥타코** | IT·정보보안 해외영업(10년 이상) | `랠릿` | 상시채용 | [상세보기](https://www.rallit.com/positions/13022) |
+| **슈프리마** | 얼굴인식 보안 솔루션 Global Sales Manager | `랠릿` | 상시채용 | [상세보기](https://www.rallit.com/positions/13045) |
+| **샌즈랩(SANDSLABInc.)** | 보안솔루션 기술영업(프리세일즈) | `랠릿` | 상시채용 | [상세보기](https://www.rallit.com/positions/13066) |
 | **파인더갭㈜** | [경력] 취약점 대응 매니저(2년 이상) | `잡코리아` | 2026-12-25 | [상세보기](https://www.jobkorea.co.kr/Recruit/GI_Read/50454822) |
 | **아마존(Amazon)** | Colo Physical Security Architect, Colo... | `랠릿` | 상시채용 | [상세보기](https://www.rallit.com/positions/7884) |
 | **이스트소프트(ESTsoft)** | [ESTsecurity] 시스템 엔지니어 | `랠릿` | 상시채용 | [상세보기](https://www.rallit.com/positions/9633) |
@@ -49,14 +57,6 @@
 | **빗썸** | Wallet Security Engineer (블록체인) | `랠릿` | 상시채용 | [상세보기](https://www.rallit.com/positions/9858) |
 | **(주)유호스트** | [자격증 지원] 정보보안/보안관제 담당 정규직 추가채용(교대) | `사람인` | 2027-01-06 | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55856073) |
 | **에브리존** | IT 보안 솔루션 고객 응대 및 지원(보안 서비스 관심 우대) | `직행(zighang)` | 2027-01-14 | [상세보기](https://zighang.com/recruitment/7cf71dab-ae49-44c4-b48c-3d837e3c9bb8) |
-| **(주)유니테스트** | (주)유니테스트 정보보안 담당자 경력 채용 | `사람인` | 2027-01-29 | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55858994) |
-| **넷마블** | 취약점 진단 및 모의해킹 담당자 | `직행(zighang)` | 2026-12-25 | [상세보기](https://zighang.com/recruitment/3b8d6aab-932c-4e83-933a-bf2a2920b697) |
-| **토스** | Security Engineer (Endpoint) | `토스 채용관` | 상시채용 | [상세보기](https://toss.im/career/job-detail?gh_jid=8047097003) |
-| **아우토크립트** | 자동차 사이버보안 기능 검증 엔지니어 [1년 이상] | `랠릿` | 2026-12-31 | [상세보기](https://www.rallit.com/positions/9009) |
-| **아이알큐더스** | [보안] 정보보안 기획자 (신입 ~ 3년 이하) | `원티드` | 상시채용 | [상세보기](https://www.wanted.co.kr/wd/403675) |
-| **써치스퀘어** | 정보보안 컨설팅-초일류 대기업 | `인크루트` | 2026-12-31 | [상세보기](https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150004189) |
-| **(주)파인앤애플시스템즈** | [2027 상반기] IT 보안 엔지니어 모집 (신입/경력) | `사람인` | 2027-01-15 | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55857069) |
-| **(주)세진중공업** | (주)세진중공업 정보보안 담당자 신입 및 경력 채용(AX혁신부) | `사람인` | 상시채용 | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55853808) |
 
 > 💡 *전체 신규 및 마감 임박 공고는 [모바일 웹 대시보드(index.html)](index.html)에서 실시간 검색으로 확인하실 수 있습니다.*
 
