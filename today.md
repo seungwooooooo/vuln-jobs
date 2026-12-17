@@ -2,62 +2,62 @@
 
 [웹 대시보드](https://seungwooooooo.github.io/vuln-jobs/)
 
-### 1. [안랩블록체인컴퍼니] 보안 관리자
+### 1. [SIEMENS(지멘스)] Sales Specialist - Security & Communication Systems
 - **플랫폼**: 랠릿 | **경력**: 미확인 | **마감**: 상시채용
-- 🔗 [채용 페이지 바로가기](https://www.rallit.com/positions/10286)
+- 🔗 [채용 페이지 바로가기](https://www.rallit.com/positions/13239)
 
-### 2. [체크멀] 리눅스 보안 개발자(주니어)
+### 2. [에임인텔리전스] Senior GTM Manager, AI Security
 - **플랫폼**: 랠릿 | **경력**: 미확인 | **마감**: 상시채용
-- 🔗 [채용 페이지 바로가기](https://www.rallit.com/positions/10342)
+- 🔗 [채용 페이지 바로가기](https://www.rallit.com/positions/13265)
 
-### 3. [체크멀] 윈도우 보안 개발자(처우20% UP / 시니어 / 8년이상)
+### 3. [시큐어포인트] 클라우드 및 보안솔루션 영업 (팀원)
 - **플랫폼**: 랠릿 | **경력**: 미확인 | **마감**: 상시채용
-- 🔗 [채용 페이지 바로가기](https://www.rallit.com/positions/10592)
+- 🔗 [채용 페이지 바로가기](https://www.rallit.com/positions/13375)
 
-### 4. [체크멀] 리눅스 보안 개발자(처우20% UP / 시니어 / 8년이상)
+### 4. [시큐어포인트] 클라우드 및 보안솔루션 영업 (팀장)
 - **플랫폼**: 랠릿 | **경력**: 미확인 | **마감**: 상시채용
-- 🔗 [채용 페이지 바로가기](https://www.rallit.com/positions/10593)
+- 🔗 [채용 페이지 바로가기](https://www.rallit.com/positions/13376)
 
-### 5. [잉카인터넷] [Sales Group] 보안솔루션 영업
+### 5. [스틸리언] 컨설팅사업본부 모의해킹 및 보안컨설팅 영업
 - **플랫폼**: 랠릿 | **경력**: 미확인 | **마감**: 상시채용
-- 🔗 [채용 페이지 바로가기](https://www.rallit.com/positions/12818)
+- 🔗 [채용 페이지 바로가기](https://www.rallit.com/positions/13383)
 
-### 6. [엔트로픽(Anthropic PBC)] Cybersecurity Sales Specialist
+### 6. [소만사] 정보보안 IT솔루션 공공고객 영업담당자
 - **플랫폼**: 랠릿 | **경력**: 미확인 | **마감**: 상시채용
-- 🔗 [채용 페이지 바로가기](https://www.rallit.com/positions/12828)
+- 🔗 [채용 페이지 바로가기](https://www.rallit.com/positions/13403)
 
-### 7. [이스트소프트(ESTsoft)] [ESTsecurity] 기업 영업 담당자
+### 7. [소만사] 정보보안 IT솔루션 기업고객 영업담당자
 - **플랫폼**: 랠릿 | **경력**: 미확인 | **마감**: 상시채용
-- 🔗 [채용 페이지 바로가기](https://www.rallit.com/positions/12938)
+- 🔗 [채용 페이지 바로가기](https://www.rallit.com/positions/13415)
 
-### 8. [인포시즈] Enterprise Account Executive — AI Security
+### 8. [아도스트] IT 보안 솔루션 기술영업 Account Manager
 - **플랫폼**: 랠릿 | **경력**: 미확인 | **마감**: 상시채용
-- 🔗 [채용 페이지 바로가기](https://www.rallit.com/positions/12995)
+- 🔗 [채용 페이지 바로가기](https://www.rallit.com/positions/13567)
 
-### 9. [인포시즈] Business Strategy & Development — AI Security
+### 9. [아도스트] IT 보안 솔루션 기술영업 | 신입·주니어
 - **플랫폼**: 랠릿 | **경력**: 미확인 | **마감**: 상시채용
-- 🔗 [채용 페이지 바로가기](https://www.rallit.com/positions/12997)
+- 🔗 [채용 페이지 바로가기](https://www.rallit.com/positions/13572)
 
-### 10. [옥타코] IT·정보보안 해외영업(10년 이상)
+### 10. [컴트루테크놀로지] 정보보안솔루션 IT기술영업 팀장
 - **플랫폼**: 랠릿 | **경력**: 미확인 | **마감**: 상시채용
-- 🔗 [채용 페이지 바로가기](https://www.rallit.com/positions/13022)
+- 🔗 [채용 페이지 바로가기](https://www.rallit.com/positions/13637)
 
-### 11. [슈프리마] 얼굴인식 보안 솔루션 Global Sales Manager
+### 11. [로그프레소] 보안 솔루션 영업 담당자
 - **플랫폼**: 랠릿 | **경력**: 미확인 | **마감**: 상시채용
-- 🔗 [채용 페이지 바로가기](https://www.rallit.com/positions/13045)
+- 🔗 [채용 페이지 바로가기](https://www.rallit.com/positions/13830)
 
-### 12. [샌즈랩(SANDSLABInc.)] 보안솔루션 기술영업(프리세일즈)
-- **플랫폼**: 랠릿 | **경력**: 미확인 | **마감**: 상시채용
-- 🔗 [채용 페이지 바로가기](https://www.rallit.com/positions/13066)
+### 12. [카카오] 서비스보안 담당자 (경력)
+- **플랫폼**: 카카오 채용관 | **경력**: 경력 미확인 | **마감**: 상시채용
+- 🔗 [채용 페이지 바로가기](https://careers.kakao.com/jobs/P-14616)
 
-### 13. [파인더갭] 취약점 대응 매니저(2년 이상)
-- **플랫폼**: 랠릿 | **경력**: 미확인 | **마감**: 상시채용
-- 🔗 [채용 페이지 바로가기](https://www.rallit.com/positions/6610)
+### 13. [에스비아이앤씨] [IT-보안]보안운영 업무
+- **플랫폼**: 직행(zighang) | **경력**: 3년 이상 | **마감**: 2026-12-18
+- 🔗 [채용 페이지 바로가기](https://zighang.com/recruitment/dac1d788-8927-4823-bd2f-9d8aef9353db)
 
-### 14. [아마존(Amazon)] Colo Physical Security Architect, Colocation Regional Engineering
-- **플랫폼**: 랠릿 | **경력**: 미확인 | **마감**: 상시채용
-- 🔗 [채용 페이지 바로가기](https://www.rallit.com/positions/7884)
+### 14. [롯데이노베이트] [롯데이노베이트] 보안플랫폼팀 보안관제 PJT계약직
+- **플랫폼**: 직행(zighang) | **경력**: 2년 이상 | **마감**: 2026-12-20
+- 🔗 [채용 페이지 바로가기](https://zighang.com/recruitment/4434cc8c-6559-4b0c-88d7-b83b73c8e5dd)
 
-### 15. [이스트소프트(ESTsoft)] [ESTsecurity] 시스템 엔지니어
-- **플랫폼**: 랠릿 | **경력**: 미확인 | **마감**: 상시채용
-- 🔗 [채용 페이지 바로가기](https://www.rallit.com/positions/9633)
+### 15. [(주)이노솔루텍] [긴급] 대전 공공기관 상주인력 모집(정보보안)
+- **플랫폼**: 사람인 | **경력**: 경력3년↑ | **마감**: 2027-01-15
+- 🔗 [채용 페이지 바로가기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55857071)
