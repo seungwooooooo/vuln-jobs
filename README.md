@@ -2,11 +2,11 @@
 
 | 전체 공고 | 신규 | 마감 임박 | 웹 대시보드 |
 | :---: | :---: | :---: | :---: |
-| **1,535건** | **63건** | **148건** | [웹 대시보드 열기](https://seungwooooooo.github.io/vuln-jobs/) |
+| **1,565건** | **98건** | **148건** | [웹 대시보드 열기](https://seungwooooooo.github.io/vuln-jobs/) |
 
 > ⚠️ 이번 배포는 **2026-12-16 수집분 마감 정리 빌드**입니다 — 아래 '신규'는 **12/16 수집 신규 확인분**이며, 2026-12-17 순수 신규 수집분이 아닙니다.
 
-> 검증 1,236 · 미검증 41 · 기타(간접 근거) 258 (TITLE_ONLY 40건 포함)
+> 검증 1,234 · 미검증 73 · 기타(간접 근거) 258 (TITLE_ONLY 72건 포함)
 
 ---
 
@@ -15,6 +15,14 @@
 ### [스틸리언] 컨설팅사업본부 모의해킹 및 보안컨설팅 영업
 - **플랫폼**: `랠릿` | **경력**: 미확인 | **지역**: 본문 참조 | **마감**: `상시채용`
 - 👉 **[공고 바로가기](https://www.rallit.com/positions/13383)**
+
+### [파인더갭㈜] [경력] 보안 취약점 검증 엔지니어(4년이상)
+- **플랫폼**: `잡코리아` | **경력**: 경력 4년 이상 | **지역**: 서울 강남구 | **마감**: `2026-12-25`
+- 👉 **[공고 바로가기](https://www.jobkorea.co.kr/Recruit/GI_Read/50454690)**
+
+### [알라딘커뮤니케이션] 정보보호팀 정보보호담당자 (기술보안)
+- **플랫폼**: `랠릿` | **경력**: 미확인 | **지역**: 본문 참조 | **마감**: `상시채용`
+- 👉 **[공고 바로가기](https://www.rallit.com/positions/14223)**
 
 ### [넷마블] 취약점 진단 및 모의해킹 담당자
 - **플랫폼**: `직행(zighang)` | **경력**: 5년 이상 | **지역**: 서울 | **마감**: `2026-12-25`
@@ -30,7 +38,7 @@
 
 ---
 
-## 🔥 신규 등록 공고 (63건 — 12/16 수집분)
+## 🔥 신규 등록 공고 (98건 — 12/16 수집분)
 
 | 기업명 | 공고 제목 | 플랫폼 | 마감일 | 링크 |
 | :--- | :--- | :---: | :---: | :---: |
@@ -45,20 +53,20 @@
 | **아도스트** | IT 보안 솔루션 기술영업   신입·주니어 | `랠릿` | 상시채용 | [상세보기](https://www.rallit.com/positions/13572) |
 | **컴트루테크놀로지** | 정보보안솔루션 IT기술영업 팀장 | `랠릿` | 상시채용 | [상세보기](https://www.rallit.com/positions/13637) |
 | **로그프레소** | 보안 솔루션 영업 담당자 | `랠릿` | 상시채용 | [상세보기](https://www.rallit.com/positions/13830) |
-| **LG유플러스** | [정보보안센터] 사이버 보안 및 침해 대응 경력채용 | `LG 채용관` | 2027-01-04 | [상세보기](https://careers.lg.com/apply/detail?id=1002518) |
-| **카카오** | 서비스보안 담당자 (경력) | `카카오 채용관` | 상시채용 | [상세보기](https://careers.kakao.com/jobs/P-14616) |
-| **에스비아이앤씨** | [IT-보안]보안운영 업무 | `직행(zighang)` | 2026-12-18 | [상세보기](https://zighang.com/recruitment/dac1d788-8927-4823-bd2f-9d8aef9353db) |
-| **롯데이노베이트** | [롯데이노베이트] 보안플랫폼팀 보안관제 PJT계약직 | `직행(zighang)` | 2026-12-20 | [상세보기](https://zighang.com/recruitment/4434cc8c-6559-4b0c-88d7-b83b73c8e5dd) |
-| **(주)이노솔루텍** | [긴급] 대전 공공기관 상주인력 모집(정보보안) | `사람인` | 2027-01-15 | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55857071) |
-| **퍼솔코리아** | U [IT 정보보안&인증 담당자/ISMS] 명품C사 본사 | `피플앤잡` | 2027-01-15 | [상세보기](https://www.peoplenjob.com/jobs/6337968) |
-| **부릉** | 인프라·보안 운영 담당자 (신입~5년) | `랠릿` | 2026-12-31 | [상세보기](https://www.rallit.com/positions/9022) |
-| **빗썸** | Wallet Security Engineer (블록체인) | `랠릿` | 상시채용 | [상세보기](https://www.rallit.com/positions/9858) |
-| **(주)유호스트** | [자격증 지원] 정보보안/보안관제 담당 정규직 추가채용(교대) | `사람인` | 2027-01-06 | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55856073) |
-| **에브리존** | IT 보안 솔루션 고객 응대 및 지원(보안 서비스 관심 우대) | `직행(zighang)` | 2027-01-14 | [상세보기](https://zighang.com/recruitment/7cf71dab-ae49-44c4-b48c-3d837e3c9bb8) |
-| **(주)유니테스트** | (주)유니테스트 정보보안 담당자 경력 채용 | `사람인` | 2027-01-29 | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55858994) |
-| **넷마블** | 취약점 진단 및 모의해킹 담당자 | `직행(zighang)` | 2026-12-25 | [상세보기](https://zighang.com/recruitment/3b8d6aab-932c-4e83-933a-bf2a2920b697) |
-| **토스** | Security Engineer (Endpoint) | `토스 채용관` | 상시채용 | [상세보기](https://toss.im/career/job-detail?gh_jid=8047097003) |
-| **아우토크립트** | 자동차 사이버보안 기능 검증 엔지니어 [1년 이상] | `랠릿` | 2026-12-31 | [상세보기](https://www.rallit.com/positions/9009) |
+| **에이에스엠엘(ASML)** | Expert Security Analyst – Security Inc... | `랠릿` | 상시채용 | [상세보기](https://www.rallit.com/positions/14024) |
+| **에이에스엠엘(ASML)** | Country Security Lead Korea & Japan | `랠릿` | 상시채용 | [상세보기](https://www.rallit.com/positions/14025) |
+| **채널코퍼레이션** | [채널톡] Chief Information Security Officer | `랠릿` | 상시채용 | [상세보기](https://www.rallit.com/positions/14026) |
+| **힐링페이퍼(강남언니)** | 보안 엔지니어 | `랠릿` | 상시채용 | [상세보기](https://www.rallit.com/positions/14029) |
+| **여기어때컴퍼니** | EndPoint Security & Data Loss Preventi... | `랠릿` | 상시채용 | [상세보기](https://www.rallit.com/positions/14032) |
+| **㈜비바리퍼블리카** | [토스플레이스] Security Engineer (이벤트 분석/위협 ... | `잡코리아` | 2027-01-09 | [상세보기](https://www.jobkorea.co.kr/Recruit/GI_Read/50508286) |
+| **토스플레이스** | Security Researcher | `랠릿` | 상시채용 | [상세보기](https://www.rallit.com/positions/14043) |
+| **채널코퍼레이션** | [채널톡] Security Engineer | `랠릿` | 상시채용 | [상세보기](https://www.rallit.com/positions/14056) |
+| **채널코퍼레이션** | [인턴][채널톡] Security Engineer | `랠릿` | 상시채용 | [상세보기](https://www.rallit.com/positions/14057) |
+| **엘브이엠에이치(LVMH)** | Associate Information Security & Compl... | `랠릿` | 상시채용 | [상세보기](https://www.rallit.com/positions/14058) |
+| **에스케이그룹 (SK)** | [SK ecoplant] 사내 정보보호 담당자 (물리보안 및 IT보안) | `랠릿` | 상시채용 | [상세보기](https://www.rallit.com/positions/14059) |
+| **롯데그룹 (LOTTE)** | [롯데이노베이트] 보안관제 | `랠릿` | 상시채용 | [상세보기](https://www.rallit.com/positions/14069) |
+| **에스케이그룹 (SK)** | [SK inc.(AX)] AI Security 전문가 | `랠릿` | 상시채용 | [상세보기](https://www.rallit.com/positions/14070) |
+| **쿠팡** | [쿠팡] Security Engineer (Global Operati... | `랠릿` | 상시채용 | [상세보기](https://www.rallit.com/positions/14086) |
 
 > 💡 *전체 신규 및 마감 임박 공고는 [모바일 웹 대시보드(index.html)](index.html)에서 실시간 검색으로 확인하실 수 있습니다.*
 

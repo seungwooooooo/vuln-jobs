@@ -46,18 +46,18 @@
 - **플랫폼**: 랠릿 | **경력**: 미확인 | **마감**: 상시채용
 - 🔗 [채용 페이지 바로가기](https://www.rallit.com/positions/13830)
 
-### 12. [카카오] 서비스보안 담당자 (경력)
-- **플랫폼**: 카카오 채용관 | **경력**: 경력 미확인 | **마감**: 상시채용
-- 🔗 [채용 페이지 바로가기](https://careers.kakao.com/jobs/P-14616)
+### 12. [에이에스엠엘(ASML)] Expert Security Analyst – Security Incident Response Team
+- **플랫폼**: 랠릿 | **경력**: 미확인 | **마감**: 상시채용
+- 🔗 [채용 페이지 바로가기](https://www.rallit.com/positions/14024)
 
-### 13. [에스비아이앤씨] [IT-보안]보안운영 업무
-- **플랫폼**: 직행(zighang) | **경력**: 3년 이상 | **마감**: 2026-12-18
-- 🔗 [채용 페이지 바로가기](https://zighang.com/recruitment/dac1d788-8927-4823-bd2f-9d8aef9353db)
+### 13. [에이에스엠엘(ASML)] Country Security Lead Korea & Japan
+- **플랫폼**: 랠릿 | **경력**: 미확인 | **마감**: 상시채용
+- 🔗 [채용 페이지 바로가기](https://www.rallit.com/positions/14025)
 
-### 14. [롯데이노베이트] [롯데이노베이트] 보안플랫폼팀 보안관제 PJT계약직
-- **플랫폼**: 직행(zighang) | **경력**: 2년 이상 | **마감**: 2026-12-20
-- 🔗 [채용 페이지 바로가기](https://zighang.com/recruitment/4434cc8c-6559-4b0c-88d7-b83b73c8e5dd)
+### 14. [채널코퍼레이션] [채널톡] Chief Information Security Officer
+- **플랫폼**: 랠릿 | **경력**: 미확인 | **마감**: 상시채용
+- 🔗 [채용 페이지 바로가기](https://www.rallit.com/positions/14026)
 
-### 15. [(주)이노솔루텍] [긴급] 대전 공공기관 상주인력 모집(정보보안)
-- **플랫폼**: 사람인 | **경력**: 경력3년↑ | **마감**: 2027-01-15
-- 🔗 [채용 페이지 바로가기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55857071)
+### 15. [힐링페이퍼(강남언니)] 보안 엔지니어
+- **플랫폼**: 랠릿 | **경력**: 미확인 | **마감**: 상시채용
+- 🔗 [채용 페이지 바로가기](https://www.rallit.com/positions/14029)
