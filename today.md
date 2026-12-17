@@ -2,62 +2,62 @@
 
 [웹 대시보드](https://seungwooooooo.github.io/vuln-jobs/)
 
-### 1. [에임인텔리전스] Senior GTM Manager, AI Security
+### 1. [어크로스비] Security Engineer 2년 이상 (전문연구요원 가능)
 - **플랫폼**: 랠릿 | **경력**: 미확인 | **마감**: 상시채용
-- 🔗 [채용 페이지 바로가기](https://www.rallit.com/positions/13265)
+- 🔗 [채용 페이지 바로가기](https://www.rallit.com/positions/14039)
 
-### 2. [시큐어포인트] 클라우드 및 보안솔루션 영업 (팀원)
-- **플랫폼**: 랠릿 | **경력**: 미확인 | **마감**: 상시채용
-- 🔗 [채용 페이지 바로가기](https://www.rallit.com/positions/13375)
+### 2. [센트릭스(Sentrix)] 정보보안 정규직/프리랜서 채용(경력)
+- **플랫폼**: 사람인 | **경력**: 경력4년↑ | **마감**: 2027-01-16
+- 🔗 [채용 페이지 바로가기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55867517)
 
-### 3. [시큐어포인트] 클라우드 및 보안솔루션 영업 (팀장)
-- **플랫폼**: 랠릿 | **경력**: 미확인 | **마감**: 상시채용
-- 🔗 [채용 페이지 바로가기](https://www.rallit.com/positions/13376)
+### 3. [(주)엘지유플러스] [정보보안센터] 사이버 보안 및 침해 대응 경력채용
+- **플랫폼**: 인크루트 | **경력**: 경력 4년↑ | **마감**: 2027-01-04
+- 🔗 [채용 페이지 바로가기](https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150003504)
 
-### 4. [스틸리언] 컨설팅사업본부 모의해킹 및 보안컨설팅 영업
-- **플랫폼**: 랠릿 | **경력**: 미확인 | **마감**: 상시채용
-- 🔗 [채용 페이지 바로가기](https://www.rallit.com/positions/13383)
+### 4. [(주)아이티센피엔에스] [ITCEN PNS] 네트워크 보안 엔지니어 담당자 채용
+- **플랫폼**: 사람인 | **경력**: 경력 3~3년 | **마감**: 2027-01-16
+- 🔗 [채용 페이지 바로가기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55867798)
 
-### 5. [소만사] 정보보안 IT솔루션 공공고객 영업담당자
-- **플랫폼**: 랠릿 | **경력**: 미확인 | **마감**: 상시채용
-- 🔗 [채용 페이지 바로가기](https://www.rallit.com/positions/13403)
+### 5. [(주)글로벌머니익스프레스] [GME/핀테크] 취약점 분석 전문가
+- **플랫폼**: 사람인 | **경력**: 경력5년↑ | **마감**: 2027-01-16
+- 🔗 [채용 페이지 바로가기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55868818)
 
-### 6. [소만사] 정보보안 IT솔루션 기업고객 영업담당자
-- **플랫폼**: 랠릿 | **경력**: 미확인 | **마감**: 상시채용
-- 🔗 [채용 페이지 바로가기](https://www.rallit.com/positions/13415)
+### 6. [그레이스앤파트너스(주)] 테크바이오 정보보안담당자(팀장급)
+- **플랫폼**: 사람인 | **경력**: 경력 5~12년 | **마감**: 2027-01-01
+- 🔗 [채용 페이지 바로가기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55870186)
 
-### 7. [아도스트] IT 보안 솔루션 기술영업 Account Manager
-- **플랫폼**: 랠릿 | **경력**: 미확인 | **마감**: 상시채용
-- 🔗 [채용 페이지 바로가기](https://www.rallit.com/positions/13567)
+### 7. [위대한상상(요기요)] [Security] Privacy Manager (개인정보보호 담당자/3년 이상)
+- **플랫폼**: 랠릿 | **경력**: 경력 3년 이상 | **마감**: 상시채용
+- 🔗 [채용 페이지 바로가기](https://www.rallit.com/positions/14184)
 
-### 8. [아도스트] IT 보안 솔루션 기술영업 | 신입·주니어
-- **플랫폼**: 랠릿 | **경력**: 미확인 | **마감**: 상시채용
-- 🔗 [채용 페이지 바로가기](https://www.rallit.com/positions/13572)
+### 8. [월트디즈니컴퍼니(The Walt Disney Company)] Manager, Information Security
+- **플랫폼**: 랠릿 | **경력**: 경력 미확인 | **마감**: 상시채용
+- 🔗 [채용 페이지 바로가기](https://www.rallit.com/positions/14151)
 
-### 9. [컴트루테크놀로지] 정보보안솔루션 IT기술영업 팀장
-- **플랫폼**: 랠릿 | **경력**: 미확인 | **마감**: 상시채용
-- 🔗 [채용 페이지 바로가기](https://www.rallit.com/positions/13637)
+### 9. [씨제이올리브영(CJ올리브영)] 보안운영 및 위협대응 담당자
+- **플랫폼**: 랠릿 | **경력**: 경력 미확인 | **마감**: 상시채용
+- 🔗 [채용 페이지 바로가기](https://www.rallit.com/positions/14133)
 
-### 10. [로그프레소] 보안 솔루션 영업 담당자
-- **플랫폼**: 랠릿 | **경력**: 미확인 | **마감**: 상시채용
-- 🔗 [채용 페이지 바로가기](https://www.rallit.com/positions/13830)
+### 10. [링세오코리아] Blue Team Lead (Cybersecurity, 침해사고대응)
+- **플랫폼**: 랠릿 | **경력**: 경력 미확인 | **마감**: 상시채용
+- 🔗 [채용 페이지 바로가기](https://www.rallit.com/positions/14160)
 
-### 11. [채널코퍼레이션] [채널톡] Chief Information Security Officer
-- **플랫폼**: 랠릿 | **경력**: 미확인 | **마감**: 상시채용
-- 🔗 [채용 페이지 바로가기](https://www.rallit.com/positions/14026)
+### 11. [현대오토에버] [Tech] Security Engineer - 인도 법인 보안&인프라 주재원
+- **플랫폼**: 랠릿 | **경력**: 10~20년 | **마감**: 상시채용
+- 🔗 [채용 페이지 바로가기](https://www.rallit.com/positions/14148)
 
-### 12. [토스플레이스] Security Engineer (이벤트 분석/위협 대응)
-- **플랫폼**: 랠릿 | **경력**: 미확인 | **마감**: 상시채용
-- 🔗 [채용 페이지 바로가기](https://www.rallit.com/positions/14042)
+### 12. [쿠팡] Staff Security Engineer (Authentication & Access/IAM)
+- **플랫폼**: 랠릿 | **경력**: 경력 미확인 | **마감**: 상시채용
+- 🔗 [채용 페이지 바로가기](https://www.rallit.com/positions/14161)
 
-### 13. [토스플레이스] Security Researcher
-- **플랫폼**: 랠릿 | **경력**: 미확인 | **마감**: 상시채용
-- 🔗 [채용 페이지 바로가기](https://www.rallit.com/positions/14043)
+### 13. [힐링페이퍼(강남언니)] 보안 엔지니어
+- **플랫폼**: 랠릿 | **경력**: 경력 미확인 | **마감**: 상시채용
+- 🔗 [채용 페이지 바로가기](https://www.rallit.com/positions/14029)
 
-### 14. [채널코퍼레이션] [채널톡] Security Engineer
-- **플랫폼**: 랠릿 | **경력**: 미확인 | **마감**: 상시채용
-- 🔗 [채용 페이지 바로가기](https://www.rallit.com/positions/14056)
+### 14. [베스트네트워크(주)] 37. 정보보안 담당자 [유명 외국계 자동차 기업]
+- **플랫폼**: 인크루트 | **경력**: 경력 5~10년 | **마감**: 상시채용
+- 🔗 [채용 페이지 바로가기](https://job.incruit.com/jobdb_info/jobpost.asp?job=2612170002675)
 
-### 15. [에스케이그룹 (SK)] [SK ecoplant] 사내 정보보호 담당자 (물리보안 및 IT보안)
-- **플랫폼**: 랠릿 | **경력**: 미확인 | **마감**: 상시채용
-- 🔗 [채용 페이지 바로가기](https://www.rallit.com/positions/14059)
+### 15. [(주)사람인에이치에스] [성남/그룹사/코스피사] 정보보안솔루션 운영 담당자
+- **플랫폼**: 사람인 | **경력**: 경력 5~15년 | **마감**: 상시채용
+- 🔗 [채용 페이지 바로가기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55869271)
