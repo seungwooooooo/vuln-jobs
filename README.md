@@ -2,11 +2,11 @@
 
 | 전체 공고 | 신규 | 마감 임박 | 웹 대시보드 |
 | :---: | :---: | :---: | :---: |
-| **1,368건** | **79건** | **104건** | [웹 대시보드 열기](https://seungwooooooo.github.io/vuln-jobs/) |
+| **1,369건** | **80건** | **104건** | [웹 대시보드 열기](https://seungwooooooo.github.io/vuln-jobs/) |
 
 > ⚠️ 이번 배포는 **2026-12-17 수집분 마감 정리 빌드**입니다 — 아래 '신규'는 **12/17 수집 신규 확인분**이며, 2026-12-18 순수 신규 수집분이 아닙니다.
 
-> 검증 1,013 · 미검증 314 · 기타(간접 근거) 41 (TITLE_ONLY 48건 포함)
+> 검증 1,013 · 미검증 315 · 기타(간접 근거) 41 (TITLE_ONLY 49건 포함)
 
 ---
 
@@ -30,11 +30,12 @@
 
 ---
 
-## 🔥 신규 등록 공고 (79건 — 12/17 수집분)
+## 🔥 신규 등록 공고 (80건 — 12/17 수집분)
 
 | 기업명 | 공고 제목 | 플랫폼 | 마감일 | 링크 |
 | :--- | :--- | :---: | :---: | :---: |
 | **어크로스비** | Security Engineer 2년 이상 (전문연구요원 가능) | `랠릿` | 상시채용 | [상세보기](https://www.rallit.com/positions/14039) |
+| **소만사** | 정보보안 소프트웨어 인증 담당자 | `랠릿` | 상시채용 | [상세보기](https://www.rallit.com/positions/14178) |
 | **아마존(Amazon)** | Delivery Consultant, Security, Profess... | `랠릿` | 상시채용 | [상세보기](https://www.rallit.com/positions/14100) |
 | **LG유플러스** | [정보보안센터] AI보안 담당자 경력채용 | `Velopers` | 2027-01-04 | [상세보기](https://velopers.kr/jobs/43826) |
 | **LG유플러스** | [정보보안센터] 무선망 보안 엔지니어 신입(석/박사)/경력 채용 | `Velopers` | 2027-01-04 | [상세보기](https://velopers.kr/jobs/67407) |
@@ -58,7 +59,6 @@
 | **Manpowersearch** | U [긴급] [우량 중견 IT 기업] 정보보호운영 팀장 | `피플앤잡` | 2026-12-21 | [상세보기](https://www.peoplenjob.com/jobs/6338721) |
 | **(주)싸이터** | [CYTUR] 주식회사 싸이터 선박 사이버 보안 연구원 신입 채용 | `사람인` | 상시채용 | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55868168) |
 | **토스뱅크** | Security Audit Team Leader | `랠릿` | 상시채용 | [상세보기](https://www.rallit.com/positions/14120) |
-| **유진투자선물(주)** | (경력) IT운영팀 - 네트워크·정보보안 담당자 | `사람인` | 2027-01-10 | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55865624) |
 
 > 💡 *전체 신규 및 마감 임박 공고는 [모바일 웹 대시보드(index.html)](index.html)에서 실시간 검색으로 확인하실 수 있습니다.*
 
