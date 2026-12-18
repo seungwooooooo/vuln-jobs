@@ -2,11 +2,11 @@
 
 | 전체 공고 | 신규 | 마감 임박 | 웹 대시보드 |
 | :---: | :---: | :---: | :---: |
-| **1,369건** | **80건** | **104건** | [웹 대시보드 열기](https://seungwooooooo.github.io/vuln-jobs/) |
+| **1,370건** | **81건** | **104건** | [웹 대시보드 열기](https://seungwooooooo.github.io/vuln-jobs/) |
 
 > ⚠️ 이번 배포는 **2026-12-17 수집분 마감 정리 빌드**입니다 — 아래 '신규'는 **12/17 수집 신규 확인분**이며, 2026-12-18 순수 신규 수집분이 아닙니다.
 
-> 검증 1,013 · 미검증 315 · 기타(간접 근거) 41 (TITLE_ONLY 49건 포함)
+> 검증 1,013 · 미검증 316 · 기타(간접 근거) 41 (TITLE_ONLY 50건 포함)
 
 ---
 
@@ -30,7 +30,7 @@
 
 ---
 
-## 🔥 신규 등록 공고 (80건 — 12/17 수집분)
+## 🔥 신규 등록 공고 (81건 — 12/17 수집분)
 
 | 기업명 | 공고 제목 | 플랫폼 | 마감일 | 링크 |
 | :--- | :--- | :---: | :---: | :---: |
@@ -39,6 +39,7 @@
 | **아마존(Amazon)** | Delivery Consultant, Security, Profess... | `랠릿` | 상시채용 | [상세보기](https://www.rallit.com/positions/14100) |
 | **LG유플러스** | [정보보안센터] AI보안 담당자 경력채용 | `Velopers` | 2027-01-04 | [상세보기](https://velopers.kr/jobs/43826) |
 | **LG유플러스** | [정보보안센터] 무선망 보안 엔지니어 신입(석/박사)/경력 채용 | `Velopers` | 2027-01-04 | [상세보기](https://velopers.kr/jobs/67407) |
+| **오늘의집** | Cloud Security Engineer (Incident Resp... | `Velopers` | 상시채용 | [상세보기](https://velopers.kr/jobs/69052) |
 | **센트릭스(Sentrix)** | 정보보안 정규직/프리랜서 채용(경력) | `사람인` | 2027-01-16 | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55867517) |
 | **(주)엘지유플러스** | [정보보안센터] 사이버 보안 및 침해 대응 경력채용 | `인크루트` | 2027-01-04 | [상세보기](https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150003504) |
 | **(주)아이티센피엔에스** | [ITCEN PNS] 네트워크 보안 엔지니어 담당자 채용 | `사람인` | 2027-01-16 | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55867798) |
@@ -58,7 +59,6 @@
 | **티시스아이티** | 정보보호(보안기획/진단) | `랠릿` | 상시채용 | [상세보기](https://www.rallit.com/positions/14215) |
 | **Manpowersearch** | U [긴급] [우량 중견 IT 기업] 정보보호운영 팀장 | `피플앤잡` | 2026-12-21 | [상세보기](https://www.peoplenjob.com/jobs/6338721) |
 | **(주)싸이터** | [CYTUR] 주식회사 싸이터 선박 사이버 보안 연구원 신입 채용 | `사람인` | 상시채용 | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55868168) |
-| **토스뱅크** | Security Audit Team Leader | `랠릿` | 상시채용 | [상세보기](https://www.rallit.com/positions/14120) |
 
 > 💡 *전체 신규 및 마감 임박 공고는 [모바일 웹 대시보드(index.html)](index.html)에서 실시간 검색으로 확인하실 수 있습니다.*
 
