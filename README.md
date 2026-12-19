@@ -2,9 +2,11 @@
 
 | 전체 공고 | 신규 | 마감 임박 | 웹 대시보드 |
 | :---: | :---: | :---: | :---: |
-| **1,456건** | **115건** | **104건** | [웹 대시보드 열기](https://seungwooooooo.github.io/vuln-jobs/) |
+| **1,432건** | **113건** | **89건** | [웹 대시보드 열기](https://seungwooooooo.github.io/vuln-jobs/) |
 
-> 검증 1,043 · 미검증 370 · 기타(간접 근거) 43 (TITLE_ONLY 44건 포함)
+> ⚠️ 이번 배포는 **2026-12-18 수집분 마감 정리 빌드**입니다 — 아래 '신규'는 **12/18 수집 신규 확인분**이며, 2026-12-19 순수 신규 수집분이 아닙니다.
+
+> 검증 1,022 · 미검증 367 · 기타(간접 근거) 43 (TITLE_ONLY 45건 포함)
 
 ---
 
@@ -44,13 +46,16 @@
 
 ---
 
-## 🔥 오늘 신규 등록 공고 (115건)
+## 🔥 신규 등록 공고 (113건 — 12/18 수집분)
 
 | 기업명 | 공고 제목 | 플랫폼 | 마감일 | 링크 |
 | :--- | :--- | :---: | :---: | :---: |
 | **파인더갭** | 보안 취약점 검증 엔지니어(4년이상) | `직행(zighang)` | 2026-12-25 | [상세보기](https://zighang.com/recruitment/976eec8b-db1e-4f73-8a9a-36884fb2c075) |
+| **롯데카드** | 시스템 보안 | `랠릿` | 상시채용 | [상세보기](https://www.rallit.com/positions/14195) |
+| **이지스엔터프라이즈** | 기술 보안 담당자(2년~7년 이하) | `랠릿` | 상시채용 | [상세보기](https://www.rallit.com/positions/14275) |
 | **파인더갭** | 취약점 운영 프로그램 PM(10년이상) | `직행(zighang)` | 2026-12-25 | [상세보기](https://zighang.com/recruitment/4d86e39b-9fac-495d-bc4f-a2be63b7843e) |
 | **파인더갭** | [경력] 취약점 대응 매니저(2년 이상) | `직행(zighang)` | 2026-12-25 | [상세보기](https://zighang.com/recruitment/067d811c-c01c-4939-8407-94d6228e4fd1) |
+| **카카오페이** | [공동체] 카카오페이 인프라 보안 엔지니어 - 네트워크 보안 | `Velopers` | 상시채용 | [상세보기](https://velopers.kr/jobs/69394) |
 | **엘지유플러스(LG유플러스)** | [정보보안센터] 디바이스 모의해킹 담당자 | `원티드` | 2027-01-06 | [상세보기](https://www.wanted.co.kr/wd/403993) |
 | **엘지유플러스(LG유플러스)** | [정보보안센터] 무선망 보안 엔지니어 | `원티드` | 2027-01-06 | [상세보기](https://www.wanted.co.kr/wd/403995) |
 | **링크정보통신(주)** | ICT/정보보안/네트워크 기획 및 문서업무 [신입/경력] 모집 | `사람인` | 2027-02-16 | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55876741) |
@@ -58,7 +63,6 @@
 | **가비아** | 보안 엔지니어 (SOC운영/정보보안) 경력직 채용 | `직행(zighang)` | 2026-12-31 | [상세보기](https://zighang.com/recruitment/8c3e7bdd-5542-4a76-8134-5add2ea90a0a) |
 | **콜마비앤에이치** | [콜마비앤에이치] IT인프라/정보보안 담당 경력 채용 | `인크루트` | 2026-12-27 | [상세보기](https://job.incruit.com/jobdb_info/jobpost.asp?job=2612180001644) |
 | **시큐어포인트** | 네트워크 보안 엔지니어(신입) | `직행(zighang)` | 2026-12-27 | [상세보기](https://zighang.com/recruitment/44415581-ab3a-4ff4-b1ef-675e36011b3c) |
-| **써니즈** | [써니즈][IT정보보안] 보안 솔루션 운영 담당자 | `직행(zighang)` | 2026-12-18 | [상세보기](https://zighang.com/recruitment/d7d38f8f-c43d-45a3-99f2-72a13482acbc) |
 | **싸이버테크** | 네트워크 보안 엔지니어(경력) 모집 | `직행(zighang)` | 2027-01-15 | [상세보기](https://zighang.com/recruitment/a792afa4-34dd-4257-8787-e2e26eea242a) |
 | **씨앤토트** | 네트워크 보안 엔지니어 모집 (신입/경력) | `직행(zighang)` | 2027-01-17 | [상세보기](https://zighang.com/recruitment/128f0f4d-e620-4a38-a6b8-8aefefd3aa20) |
 | **씨나몬** | 클라우드 보안 엔지니어(고객사 상주) | `직행(zighang)` | 2027-02-11 | [상세보기](https://zighang.com/recruitment/97aa9575-d6df-431a-936d-c593cfe75179) |
@@ -71,8 +75,6 @@
 | **에스티유니타스** | [ST UNITAS] 정보보안팀 기술보안 담당자 인재채용 | `직행(zighang)` | 2027-01-16 | [상세보기](https://zighang.com/recruitment/f7dde445-a526-4537-b8d7-2a4f17f96010) |
 | **써치스퀘어** | 정보보안(국내 대기업) | `직행(zighang)` | 2027-01-01 | [상세보기](https://zighang.com/recruitment/15573f42-8ce4-45d3-ae73-2f265b3822fb) |
 | **타이호인스트** | 손해보험사 정보보안/보안인프라 운영 담당자 모집(중급) | `직행(zighang)` | 2027-01-17 | [상세보기](https://zighang.com/recruitment/ae2f5a0d-658d-4bce-a370-786bad40f31e) |
-| **아이티사람들** | [긴급,,, 보안관제/보안솔루션운영(금융사경험자) - 여의도] | `직행(zighang)` | 2026-12-22 | [상세보기](https://zighang.com/recruitment/405264f9-4b2a-4934-b017-84ffedbd3618) |
-| **엑스큐어넷** | 보안솔루션 기술 엔지니어 채용 | `직행(zighang)` | 2027-02-12 | [상세보기](https://zighang.com/recruitment/373bcec4-7e17-469e-a63e-127e349a50bb) |
 
 > 💡 *전체 신규 및 마감 임박 공고는 [모바일 웹 대시보드(index.html)](index.html)에서 실시간 검색으로 확인하실 수 있습니다.*
 
@@ -83,17 +85,17 @@
 | 기업명 | 공고 제목 | 플랫폼 | 마감일 | 링크 |
 | :--- | :--- | :---: | :---: | :---: |
 | **LG유플러스** | [정보보안센터] 개인정보정책팀 Manager 경력채용 | `LG 채용관` | `2026-12-20` | [상세보기](https://careers.lg.com/apply/detail?id=1001511) |
-| **에스비아이앤씨** | [IT-보안]보안운영 업무 | `직행(zighang)` | `2026-12-18` | [상세보기](https://zighang.com/recruitment/dac1d788-8927-4823-bd2f-9d8aef9353db) |
 | **코어테크넷** | OS 보안 엔지니어 모집 | `직행(zighang)` | `2026-12-19` | [상세보기](https://zighang.com/recruitment/908860de-f384-4073-bf2b-b1be08208fa8) |
 | **(주)크몽** | 정보보안 담당자 (5년 이상) | `리멤버` | `2026-12-20` | [상세보기](https://career.rememberapp.co.kr/job/posting/359560) |
 | **에스비아이앤씨** | [IT-보안] 경기 분당 보안운영 업무 | `직행(zighang)` | `2026-12-20` | [상세보기](https://zighang.com/recruitment/7815f925-c8fc-44d7-8971-b4f0fed203f1) |
-| **HR 컨설팅(주)** | CISO CPO 정보보안 임원 | `피플앤잡` | `2026-12-18` | [상세보기](https://www.peoplenjob.com/jobs/6330772) |
 | **롯데이노베이트** | [롯데이노베이트] 보안플랫폼팀 보안관제 PJT계약직 | `직행(zighang)` | `2026-12-20` | [상세보기](https://zighang.com/recruitment/4434cc8c-6559-4b0c-88d7-b83b73c8e5dd) |
-| **피플렙** | [ICT인프라 솔루션 기업] 보안솔루션 Pre-Sales | `피플앤잡` | `2026-12-18` | [상세보기](https://www.peoplenjob.com/jobs/6335370) |
 | **(주)엑스큐어넷** | 정보보안 솔루션 웹 UI 개발자 (경력 5년 이상) | `사람인` | `2026-12-19` | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55617790) |
-| **(주)머스캣** | 정보보안 보안 관제 경력직 채용 여의도 H카드 상주(4조 2교대) | `사람인` | `2026-12-18` | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55605569) |
 | **비트러스트** | 네트워크 보안 / AWS 보안 운영 엔지니어 모집 | `직행(zighang)` | `2026-12-21` | [상세보기](https://zighang.com/recruitment/9fb0820d-efb5-4876-8351-cf52c8fc9b43) |
 | **LG유플러스** | [정보보안센터] 디바이스 모의해킹 담당자 | `LG 채용관` | `2026-12-20` | [상세보기](https://careers.lg.com/apply/detail?id=1002507) |
 | **동훈아이텍** | 네트워크 보안 엔지니어 (3년 이상) | `원티드` | `2026-12-20` | [상세보기](https://www.wanted.co.kr/wd/400663) |
 | **파워에이치알** | [코스닥-보안업체] 정보보호 컨설팅 PM, PL | `사람인` | `2026-12-20` | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55763278) |
 | **(주)피앤피시큐어** | [피앤피시큐어 및 관계사] 정보보안 솔루션 제품 인증 담당자 채용 | `인크루트` | `2026-12-20` | [상세보기](https://job.incruit.com/jobdb_info/jobpost.asp?job=2611230000747) |
+| **엔씨소프트** | [계약직] 보안 취약점 분석(모의해킹) 담당자 모집(육아휴직 대체) | `Velopers` | `2026-12-21` | [상세보기](https://velopers.kr/jobs/52917) |
+| **롯데그룹 (LOTTE)** | [롯데이노베이트] 보안관제 | `랠릿` | `2026-12-22` | [상세보기](https://www.rallit.com/positions/14069) |
+| **(주)케이맨파워** | [중견그룹] 정보보안 팀장 (과장급) | `사람인` | `2026-12-21` | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55765620) |
+| **(주)엔씨** | [계약직] 보안 취약점 분석(모의해킹) 담당자 모집(육아휴직 대체) | `인크루트` | `2026-12-20` | [상세보기](https://job.incruit.com/jobdb_info/jobpost.asp?job=2611300004501) |
