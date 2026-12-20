@@ -2,9 +2,11 @@
 
 | 전체 공고 | 신규 | 마감 임박 | 웹 대시보드 |
 | :---: | :---: | :---: | :---: |
-| **1,465건** | **50건** | **91건** | [웹 대시보드 열기](https://seungwooooooo.github.io/vuln-jobs/) |
+| **1,447건** | **50건** | **97건** | [웹 대시보드 열기](https://seungwooooooo.github.io/vuln-jobs/) |
 
-> 검증 1,307 · 미검증 117 · 기타(간접 근거) 41 (TITLE_ONLY 54건 포함)
+> ⚠️ 이번 배포는 **2026-12-19 수집분 마감 정리 빌드**입니다 — 아래 '신규'는 **12/19 수집 신규 확인분**이며, 2026-12-20 순수 신규 수집분이 아닙니다.
+
+> 검증 1,287 · 미검증 119 · 기타(간접 근거) 41 (TITLE_ONLY 56건 포함)
 
 ---
 
@@ -44,11 +46,12 @@
 
 ---
 
-## 🔥 오늘 신규 등록 공고 (50건)
+## 🔥 신규 등록 공고 (50건 — 12/19 수집분)
 
 | 기업명 | 공고 제목 | 플랫폼 | 마감일 | 링크 |
 | :--- | :--- | :---: | :---: | :---: |
-| **롯데카드** | 시스템 보안 | `랠릿` | 상시채용 | [상세보기](https://www.rallit.com/positions/14195) |
+| **시큐어포인트** | 보안 솔루션 엔지니어(인증·암호화 보안) | `랠릿` | 상시채용 | [상세보기](https://www.rallit.com/positions/14211) |
+| **팬딩(Fanding)** | 보안 담당자 (5년 이상) | `랠릿` | 상시채용 | [상세보기](https://www.rallit.com/positions/14219) |
 | **카카오페이** | [공동체] 카카오페이 인프라 보안 엔지니어 - 네트워크 보안 | `직행(zighang)` | 2027-03-19 | [상세보기](https://zighang.com/recruitment/ee3a0cbd-d852-4234-b587-554bee82eef9) |
 | **아이티언** | 보안 엔지니어(신입/경력) 채용 | `직행(zighang)` | 2026-12-25 | [상세보기](https://zighang.com/recruitment/40123994-7bd0-439d-ac2e-39dcedd991c9) |
 | **에이플러스라이프** | [에이플러스라이프] 정보보안 및 인프라 보안 경력직 직원 채용 | `직행(zighang)` | 2027-01-17 | [상세보기](https://zighang.com/recruitment/1051adb7-60ed-44bb-a399-147814247bd2) |
@@ -63,7 +66,6 @@
 | **주식회사 메타써치** | 정보보안 경력 채용 | `인크루트` | 2027-01-18 | [상세보기](https://job.incruit.com/jobdb_info/jobpost.asp?job=2612190000200) |
 | **CJ올리브네트웍스** | [경력] 네트워크/OT 보안 엔지니어 | `직행(zighang)` | 상시채용 | [상세보기](https://zighang.com/recruitment/ff616da4-0ec4-4e7d-8b55-5facde38756e) |
 | **윈스테크넷** | 상시채용(신입) - 보안관제 | `직행(zighang)` | 2026-12-31 | [상세보기](https://zighang.com/recruitment/e3fae69f-b8c7-4872-bdb2-c0916c39b199) |
-| **HR풀림** | 국내 가전제품 유통 대기업 정보보호담당자 (대리 ~ 과장) 채용 | `피플앤잡` | 2026-12-19 | [상세보기](https://www.peoplenjob.com/jobs/6337241) |
 | **쿤텍** | 공급망 보안 솔루션 구축 PM급 엔지니어 | `랠릿` | 상시채용 | [상세보기](https://www.rallit.com/positions/14252) |
 | **나우베스트 코리아** | 글로벌 유명 명품 기업 / Cybersecurity Complianc... | `피플앤잡` | 2026-12-31 | [상세보기](https://www.peoplenjob.com/jobs/6320095) |
 | **피플렙** | [ICT인프라 솔루션 기업] 보안솔루션 Pre-Sales | `피플앤잡` | 2026-12-22 | [상세보기](https://www.peoplenjob.com/jobs/6337230) |
@@ -84,16 +86,16 @@
 | :--- | :--- | :---: | :---: | :---: |
 | **LG유플러스** | [정보보안센터] 개인정보정책팀 Manager 경력채용 | `LG 채용관` | `2026-12-20` | [상세보기](https://careers.lg.com/apply/detail?id=1001511) |
 | **(주)크몽** | 정보보안 담당자 (5년 이상) | `리멤버` | `2026-12-20` | [상세보기](https://career.rememberapp.co.kr/job/posting/359560) |
-| **(주)엑스큐어넷** | 정보보안 솔루션 웹 UI 개발자 (경력 5년 이상) | `사람인` | `2026-12-19` | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55617790) |
 | **동훈아이텍** | 네트워크 보안 엔지니어 (3년 이상) | `원티드` | `2026-12-20` | [상세보기](https://www.wanted.co.kr/wd/400663) |
 | **파워에이치알** | [코스닥-보안업체] 정보보호 컨설팅 PM, PL | `사람인` | `2026-12-20` | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55763278) |
+| **피플워크(주)** | Cyber Security Assistant Manager - 외국계... | `피플앤잡` | `2026-12-23` | [상세보기](https://www.peoplenjob.com/jobs/6323958) |
 | **엔씨소프트** | [계약직] 보안 취약점 분석(모의해킹) 담당자 모집(육아휴직 대체) | `Velopers` | `2026-12-21` | [상세보기](https://velopers.kr/jobs/52917) |
 | **롯데그룹 (LOTTE)** | [롯데이노베이트] 보안관제 | `랠릿` | `2026-12-22` | [상세보기](https://www.rallit.com/positions/14069) |
 | **에이치알제이(HRJ)** | [국내 유명 제약/화장품 대기업] 정보보안 팀장 | `사람인` | `2026-12-21` | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55765342) |
 | **에버브레인컨설팅(주)** | [SaaS AI 플랫폼 개발사]AI기반 정보보안(DLP) 백엔드 개발자 | `사람인` | `2026-12-21` | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55765657) |
 | **크몽(kmong)** | 정보보안 담당자 (5년 이상) | `원티드` | `2026-12-20` | [상세보기](https://www.wanted.co.kr/wd/402096) |
-| **(주)머스캣** | (개인)정보보호 컨설턴트(관리체계) 경력직 채용공고 | `사람인` | `2026-12-19` | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55620017) |
 | **(주)티빙** | [티빙] 개인정보보호 담당 경력채용 | `사람인` | `2026-12-20` | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55844142) |
-| **(주)커리어라이즈** | [우량 IT정보보안 기업] IT 보안 컨설팅 경력자 | `사람인` | `2026-12-19` | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55756416) |
-| **퍼솔코리아** | [IT 보안&인증 담당자/ISMS] 명품C사 본사 | `피플앤잡` | `2026-12-19` | [상세보기](https://www.peoplenjob.com/jobs/6337371) |
+| **제이투이** | [보안 SM 방배] 커머스 클라우드 보안 운영 (2) | `직행(zighang)` | `2026-12-23` | [상세보기](https://zighang.com/recruitment/0a5be0f2-7337-43dc-8200-ee5623a96838) |
 | **롯데이노베이트** | [롯데이노베이트] 보안플랫폼팀 보안관제 PJT계약직 | `직행(zighang)` | `2026-12-20` | [상세보기](https://zighang.com/recruitment/4434cc8c-6559-4b0c-88d7-b83b73c8e5dd) |
+| **제이엠케이파트너스** | [경력직 채용] 보안 아키텍트 / SI 보안기술 리더 | `직행(zighang)` | `2026-12-21` | [상세보기](https://zighang.com/recruitment/e65dcbee-b731-455b-9355-721806a2f150) |
+| **엔씨소프트** | [NC][계약직] 보안 취약점 분석(모의해킹) 담당자 모집(육아휴직 ... | `직행(zighang)` | `2026-12-20` | [상세보기](https://zighang.com/recruitment/34fe113a-356d-4e24-8066-31900faea561) |
