@@ -2,11 +2,11 @@
 
 | 전체 공고 | 신규 | 마감 임박 | 웹 대시보드 |
 | :---: | :---: | :---: | :---: |
-| **1,435건** | **46건** | **99건** | [웹 대시보드 열기](https://seungwooooooo.github.io/vuln-jobs/) |
+| **1,436건** | **47건** | **99건** | [웹 대시보드 열기](https://seungwooooooo.github.io/vuln-jobs/) |
 
 > ⚠️ 이번 배포는 **2026-12-22 수집분 마감 정리 빌드**입니다 — 아래 '신규'는 **12/22 수집 신규 확인분**이며, 2026-12-23 순수 신규 수집분이 아닙니다.
 
-> 검증 897 · 미검증 101 · 기타(간접 근거) 437 (TITLE_ONLY 93건 포함)
+> 검증 897 · 미검증 102 · 기타(간접 근거) 437 (TITLE_ONLY 94건 포함)
 
 ---
 
@@ -38,13 +38,14 @@
 
 ---
 
-## 🔥 신규 등록 공고 (46건 — 12/22 수집분)
+## 🔥 신규 등록 공고 (47건 — 12/22 수집분)
 
 | 기업명 | 공고 제목 | 플랫폼 | 마감일 | 링크 |
 | :--- | :--- | :---: | :---: | :---: |
 | **그래파이** | Cloud Platform & Security Engineer (클라... | `랠릿` | 상시채용 | [상세보기](https://www.rallit.com/positions/15007) |
 | **비댁스** | Security Engineer(Cloud & Infrastructu... | `랠릿` | 상시채용 | [상세보기](https://www.rallit.com/positions/15041) |
 | **테슬라(Tesla)** | Vehicle Cybersecurity Compliance Engin... | `랠릿` | 상시채용 | [상세보기](https://www.rallit.com/positions/15044) |
+| **SIEMENS(지멘스)** | Project Manager (Security & Communicat... | `랠릿` | 상시채용 | [상세보기](https://www.rallit.com/positions/15134) |
 | **(주)카카오엔터테인먼트** | 보안기술 취약점 점검 담당자 | `리멤버` | 2027-01-05 | [상세보기](https://career.rememberapp.co.kr/job/posting/362399) |
 | **카카오뱅크** | 어플리케이션 보안 담당자 (DevSecOps) (계약직) | `Velopers` | 2027-01-07 | [상세보기](https://velopers.kr/jobs/74983) |
 | **케이뱅크** | 엔드포인트 보안 운영 담당자 | `Velopers` | 2027-01-06 | [상세보기](https://velopers.kr/jobs/75129) |
@@ -66,7 +67,6 @@
 | **네오플** | [정보보안실] 개인정보 보호 담당자 (근무지: 제주본사) | `Velopers` | 상시채용 | [상세보기](https://velopers.kr/jobs/72597) |
 | **(주)디앤오씨엠** | [본사] 개인정보보호 담당 경력사원 채용 | `인크루트` | 2027-01-04 | [상세보기](https://job.incruit.com/jobdb_info/jobpost.asp?job=2612220000225) |
 | **(주)D&O** | [LG그룹 D&O] 본사 개인정보보호 담당 경력사원 | `리멤버` | 2027-01-04 | [상세보기](https://career.rememberapp.co.kr/job/posting/362425) |
-| **네이버클라우드 주식회사** | [NAVER CLOUD] AI for Security 서비스 기획 ·... | `인크루트` | 상시채용 | [상세보기](https://job.incruit.com/jobdb_info/jobpost.asp?job=2612210004448) |
 
 > 💡 *전체 신규 및 마감 임박 공고는 [모바일 웹 대시보드(index.html)](index.html)에서 실시간 검색으로 확인하실 수 있습니다.*
 
