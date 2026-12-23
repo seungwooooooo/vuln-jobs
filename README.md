@@ -2,11 +2,11 @@
 
 | 전체 공고 | 신규 | 마감 임박 | 웹 대시보드 |
 | :---: | :---: | :---: | :---: |
-| **1,433건** | **44건** | **99건** | [웹 대시보드 열기](https://seungwooooooo.github.io/vuln-jobs/) |
+| **1,435건** | **46건** | **99건** | [웹 대시보드 열기](https://seungwooooooo.github.io/vuln-jobs/) |
 
 > ⚠️ 이번 배포는 **2026-12-22 수집분 마감 정리 빌드**입니다 — 아래 '신규'는 **12/22 수집 신규 확인분**이며, 2026-12-23 순수 신규 수집분이 아닙니다.
 
-> 검증 897 · 미검증 99 · 기타(간접 근거) 437 (TITLE_ONLY 91건 포함)
+> 검증 897 · 미검증 101 · 기타(간접 근거) 437 (TITLE_ONLY 93건 포함)
 
 ---
 
@@ -38,7 +38,7 @@
 
 ---
 
-## 🔥 신규 등록 공고 (44건 — 12/22 수집분)
+## 🔥 신규 등록 공고 (46건 — 12/22 수집분)
 
 | 기업명 | 공고 제목 | 플랫폼 | 마감일 | 링크 |
 | :--- | :--- | :---: | :---: | :---: |
@@ -46,6 +46,8 @@
 | **비댁스** | Security Engineer(Cloud & Infrastructu... | `랠릿` | 상시채용 | [상세보기](https://www.rallit.com/positions/15041) |
 | **테슬라(Tesla)** | Vehicle Cybersecurity Compliance Engin... | `랠릿` | 상시채용 | [상세보기](https://www.rallit.com/positions/15044) |
 | **(주)카카오엔터테인먼트** | 보안기술 취약점 점검 담당자 | `리멤버` | 2027-01-05 | [상세보기](https://career.rememberapp.co.kr/job/posting/362399) |
+| **카카오뱅크** | 어플리케이션 보안 담당자 (DevSecOps) (계약직) | `Velopers` | 2027-01-07 | [상세보기](https://velopers.kr/jobs/74983) |
+| **케이뱅크** | 엔드포인트 보안 운영 담당자 | `Velopers` | 2027-01-06 | [상세보기](https://velopers.kr/jobs/75129) |
 | **SK주식회사(AX)** | 보안 운영 전문가 영입 | `SK 채용관` | 2027-01-28 | [상세보기](https://www.skcareers.com/Recruit/Detail/R262782) |
 | **쿤텍** | 보안 솔루션 엔지니어 | `직행(zighang)` | 2027-01-20 | [상세보기](https://zighang.com/recruitment/d34a5efd-d629-4b5c-83e4-96fd1be6dcfa) |
 | **커리어라이즈** | [우량 IT정보보안 기업] IT 보안 컨설팅 경력자 | `직행(zighang)` | 2027-01-05 | [상세보기](https://zighang.com/recruitment/36441558-ecfd-469e-bc92-3153033915ba) |
@@ -65,8 +67,6 @@
 | **(주)디앤오씨엠** | [본사] 개인정보보호 담당 경력사원 채용 | `인크루트` | 2027-01-04 | [상세보기](https://job.incruit.com/jobdb_info/jobpost.asp?job=2612220000225) |
 | **(주)D&O** | [LG그룹 D&O] 본사 개인정보보호 담당 경력사원 | `리멤버` | 2027-01-04 | [상세보기](https://career.rememberapp.co.kr/job/posting/362425) |
 | **네이버클라우드 주식회사** | [NAVER CLOUD] AI for Security 서비스 기획 ·... | `인크루트` | 상시채용 | [상세보기](https://job.incruit.com/jobdb_info/jobpost.asp?job=2612210004448) |
-| **케이비증권(주)** | 정보보호부 경력직(연봉계약직) 채용 | `인크루트` | 2026-12-28 | [상세보기](https://job.incruit.com/jobdb_info/jobpost.asp?job=2612220000210) |
-| **케이비핀테크** | 보안 엔지니어 AWS IAM 엔드포인트 보안 | `원티드` | 상시채용 | [상세보기](https://www.wanted.co.kr/wd/404659) |
 
 > 💡 *전체 신규 및 마감 임박 공고는 [모바일 웹 대시보드(index.html)](index.html)에서 실시간 검색으로 확인하실 수 있습니다.*
 
