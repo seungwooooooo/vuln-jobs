@@ -2,11 +2,11 @@
 
 | 전체 공고 | 신규 | 마감 임박 | 웹 대시보드 |
 | :---: | :---: | :---: | :---: |
-| **1,431건** | **42건** | **99건** | [웹 대시보드 열기](https://seungwooooooo.github.io/vuln-jobs/) |
+| **1,433건** | **44건** | **99건** | [웹 대시보드 열기](https://seungwooooooo.github.io/vuln-jobs/) |
 
 > ⚠️ 이번 배포는 **2026-12-22 수집분 마감 정리 빌드**입니다 — 아래 '신규'는 **12/22 수집 신규 확인분**이며, 2026-12-23 순수 신규 수집분이 아닙니다.
 
-> 검증 897 · 미검증 97 · 기타(간접 근거) 437 (TITLE_ONLY 89건 포함)
+> 검증 897 · 미검증 99 · 기타(간접 근거) 437 (TITLE_ONLY 91건 포함)
 
 ---
 
@@ -38,11 +38,13 @@
 
 ---
 
-## 🔥 신규 등록 공고 (42건 — 12/22 수집분)
+## 🔥 신규 등록 공고 (44건 — 12/22 수집분)
 
 | 기업명 | 공고 제목 | 플랫폼 | 마감일 | 링크 |
 | :--- | :--- | :---: | :---: | :---: |
 | **그래파이** | Cloud Platform & Security Engineer (클라... | `랠릿` | 상시채용 | [상세보기](https://www.rallit.com/positions/15007) |
+| **비댁스** | Security Engineer(Cloud & Infrastructu... | `랠릿` | 상시채용 | [상세보기](https://www.rallit.com/positions/15041) |
+| **테슬라(Tesla)** | Vehicle Cybersecurity Compliance Engin... | `랠릿` | 상시채용 | [상세보기](https://www.rallit.com/positions/15044) |
 | **(주)카카오엔터테인먼트** | 보안기술 취약점 점검 담당자 | `리멤버` | 2027-01-05 | [상세보기](https://career.rememberapp.co.kr/job/posting/362399) |
 | **SK주식회사(AX)** | 보안 운영 전문가 영입 | `SK 채용관` | 2027-01-28 | [상세보기](https://www.skcareers.com/Recruit/Detail/R262782) |
 | **쿤텍** | 보안 솔루션 엔지니어 | `직행(zighang)` | 2027-01-20 | [상세보기](https://zighang.com/recruitment/d34a5efd-d629-4b5c-83e4-96fd1be6dcfa) |
@@ -65,8 +67,6 @@
 | **네이버클라우드 주식회사** | [NAVER CLOUD] AI for Security 서비스 기획 ·... | `인크루트` | 상시채용 | [상세보기](https://job.incruit.com/jobdb_info/jobpost.asp?job=2612210004448) |
 | **케이비증권(주)** | 정보보호부 경력직(연봉계약직) 채용 | `인크루트` | 2026-12-28 | [상세보기](https://job.incruit.com/jobdb_info/jobpost.asp?job=2612220000210) |
 | **케이비핀테크** | 보안 엔지니어 AWS IAM 엔드포인트 보안 | `원티드` | 상시채용 | [상세보기](https://www.wanted.co.kr/wd/404659) |
-| **씨아이솔루션** | 보안 솔루션(SPARROW) | `직행(zighang)` | 2027-01-20 | [상세보기](https://zighang.com/recruitment/00744c3b-9912-4e38-a04f-b344a0664264) |
-| **터닝포인트에이치알** | [대기업] 네트워크 보안 엔지니어 | `직행(zighang)` | 2026-12-31 | [상세보기](https://zighang.com/recruitment/b96e0195-1791-4ef7-bc6a-f1e0043ed14c) |
 
 > 💡 *전체 신규 및 마감 임박 공고는 [모바일 웹 대시보드(index.html)](index.html)에서 실시간 검색으로 확인하실 수 있습니다.*
 
