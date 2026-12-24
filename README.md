@@ -2,15 +2,23 @@
 
 | 전체 공고 | 신규 | 마감 임박 | 웹 대시보드 |
 | :---: | :---: | :---: | :---: |
-| **1,762건** | **345건** | **100건** | [웹 대시보드 열기](https://seungwooooooo.github.io/vuln-jobs/) |
+| **1,766건** | **350건** | **100건** | [웹 대시보드 열기](https://seungwooooooo.github.io/vuln-jobs/) |
 
 > ⚠️ 이번 배포는 **2026-12-23 수집분 마감 정리 빌드**입니다 — 아래 '신규'는 **12/23 수집 신규 확인분**이며, 2026-12-24 순수 신규 수집분이 아닙니다.
 
-> 검증 947 · 미검증 110 · 기타(간접 근거) 705 (TITLE_ONLY 99건 포함)
+> 검증 947 · 미검증 114 · 기타(간접 근거) 705 (TITLE_ONLY 104건 포함)
 
 ---
 
 ## 🎯 핵심 취약점 진단 추천 공고
+
+### [컴투스플랫폼] (플랫폼) 기술보안 담당자 (웹 취약점 진단 / 보안성 검토) (2년 이상)
+- **플랫폼**: `Velopers` | **경력**: 미확인 | **지역**: 본문 참조 | **마감**: `상시채용`
+- 👉 **[공고 바로가기](https://velopers.kr/jobs/46268)**
+
+### [카카오뱅크] 모의해킹 및 취약점분석 담당자(Red Team)
+- **플랫폼**: `Velopers` | **경력**: 미확인 | **지역**: 본문 참조 | **마감**: `상시채용`
+- 👉 **[공고 바로가기](https://velopers.kr/jobs/76092)**
 
 ### [IT SI 전문대기업] 정보보안 취약점진단 및 보안관제CERT
 - **플랫폼**: `잡코리아` | **경력**: 경력 3년 이상 | **지역**: 서울 중구 | **마감**: `2027-02-28`
@@ -36,17 +44,9 @@
 - **플랫폼**: `잡코리아` | **경력**: 경력 1년 이상 | **지역**: 서울 영등포구 | **마감**: `2027-01-08`
 - 👉 **[공고 바로가기](https://www.jobkorea.co.kr/Recruit/GI_Read/50357722)**
 
-### [중견기업(300명이상)] [정보보안 코스닥] 취약점 진단 PL - 경력직
-- **플랫폼**: `잡코리아` | **경력**: 경력 3년 이상 | **지역**: 광주 북구 | **마감**: `2027-01-17`
-- 👉 **[공고 바로가기](https://www.jobkorea.co.kr/Recruit/GI_Read/50562298)**
-
-### [대기업 계열사·자회사] 대기업계열 IT사 취약점진단 6년 이상 12년 이하
-- **플랫폼**: `잡코리아` | **경력**: 경력 6년 이상 | **지역**: 서울 동대문구 | **마감**: `2027-03-11`
-- 👉 **[공고 바로가기](https://www.jobkorea.co.kr/Recruit/GI_Read/50528484)**
-
 ---
 
-## 🔥 신규 등록 공고 (345건 — 12/23 수집분)
+## 🔥 신규 등록 공고 (350건 — 12/23 수집분)
 
 | 기업명 | 공고 제목 | 플랫폼 | 마감일 | 링크 |
 | :--- | :--- | :---: | :---: | :---: |
@@ -54,7 +54,12 @@
 | **에이에스엠엘(ASML)** | Senior Security Risk Specialist - Korea | `랠릿` | 상시채용 | [상세보기](https://www.rallit.com/positions/15181) |
 | **브레이브모바일(숨고,Soomgo)** | Security Engineer | `랠릿` | 상시채용 | [상세보기](https://www.rallit.com/positions/15197) |
 | **지란지교소프트** | [판교] 보안솔루션 구축 PM (3년 이상/외근직) | `랠릿` | 상시채용 | [상세보기](https://www.rallit.com/positions/15226) |
+| **컴투스플랫폼** | (플랫폼) 기술보안 담당자 (웹 취약점 진단 / 보안성 검토) (2년... | `Velopers` | 상시채용 | [상세보기](https://velopers.kr/jobs/46268) |
 | **케이뱅크** | 엔드포인트 보안 운영 담당자 | `직행(zighang)` | 2027-01-06 | [상세보기](https://zighang.com/recruitment/c38dc0bd-63ef-4a6f-a859-2b9f6f3314fb) |
+| **하이브** | [HYBE] Security Engineering Lead (인프라보... | `Velopers` | 상시채용 | [상세보기](https://velopers.kr/jobs/75488) |
+| **하이브** | [HYBE] Security Engineer (네트워크 보안) | `Velopers` | 상시채용 | [상세보기](https://velopers.kr/jobs/75489) |
+| **카카오뱅크** | 모의해킹 및 취약점분석 담당자(Red Team) | `Velopers` | 상시채용 | [상세보기](https://velopers.kr/jobs/76092) |
+| **뱅크샐러드** | Security Engineer (보안 엔지니어) | `Velopers` | 상시채용 | [상세보기](https://velopers.kr/jobs/76242) |
 | **아이앤씨기술** | 보안 장비 엔지니어 | `직행(zighang)` | 2026-12-25 | [상세보기](https://zighang.com/recruitment/45f63975-49e0-4c7c-a848-969c4c5e4653) |
 | **SK** | 보안 운영 전문가 영입 | `직행(zighang)` | 2027-01-28 | [상세보기](https://zighang.com/recruitment/132f5e44-a1fa-41d6-bd5f-68b2a7666233) |
 | **위드네트웍스** | 부산지사 네트워크 및 보안 엔지니어 채용 | `직행(zighang)` | 2027-01-22 | [상세보기](https://zighang.com/recruitment/1206654f-fd50-4fc5-bec8-34baafefc035) |
@@ -70,11 +75,6 @@
 | **대기업 계열사·자회사** | 을지로 위치 대기업 계열 SI회사 정보보안 대리-과장급 | `잡코리아` | 2027-01-18 | [상세보기](https://www.jobkorea.co.kr/Recruit/GI_Read/50569080) |
 | **우량 IT정보보안 기업** | [우량 IT정보보안 기업] IT 보안 컨설팅 경력자 | `잡코리아` | 2026-12-27 | [상세보기](https://www.jobkorea.co.kr/Recruit/GI_Read/50064153) |
 | **중소기업(300명이하)** | 보안인증 심사 및 정보보호 컨설팅 전문가 채용[서울 및 수도권] | `잡코리아` | 2027-03-03 | [상세보기](https://www.jobkorea.co.kr/Recruit/GI_Read/50479694) |
-| **(주)휴넷** | [휴넷] 정보보안 담당자 [정규직/경력] | `잡코리아` | 2027-01-16 | [상세보기](https://www.jobkorea.co.kr/Recruit/GI_Read/50380462) |
-| **중견기업(300명이상)** | Cyber Security(Junior)/( -7년 이하) - 반도체... | `잡코리아` | 2027-02-03 | [상세보기](https://www.jobkorea.co.kr/Recruit/GI_Read/50311632) |
-| **현대오토에버㈜** | 클라우드 보안성 검토 및 관리 | `잡코리아` | 2026-12-28 | [상세보기](https://www.jobkorea.co.kr/Recruit/GI_Read/50473101) |
-| **㈜위대한상상** | [Security] Information Security Manage... | `잡코리아` | 2027-01-05 | [상세보기](https://www.jobkorea.co.kr/Recruit/GI_Read/50317920) |
-| **제이씨현시스템㈜** | AI 정보보안 솔루션 연구개발 경력자 채용 | `잡코리아` | 2027-02-15 | [상세보기](https://www.jobkorea.co.kr/Recruit/GI_Read/50566985) |
 
 > 💡 *전체 신규 및 마감 임박 공고는 [모바일 웹 대시보드(index.html)](index.html)에서 실시간 검색으로 확인하실 수 있습니다.*
 
