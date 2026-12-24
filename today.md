@@ -2,13 +2,13 @@
 
 [웹 대시보드](https://seungwooooooo.github.io/vuln-jobs/)
 
-### 1. [그래파이] Cloud Platform & Security Engineer (클라우드·보안)
+### 1. [휴렛팩커드(HP)] Low Level Security Engineer
 - **플랫폼**: 랠릿 | **경력**: 미확인 | **마감**: 상시채용
-- 🔗 [채용 페이지 바로가기](https://www.rallit.com/positions/15007)
+- 🔗 [채용 페이지 바로가기](https://www.rallit.com/positions/15179)
 
-### 2. [케이뱅크] 엔드포인트 보안 운영 담당자
-- **플랫폼**: Velopers | **경력**: 미확인 | **마감**: 2027-01-06
-- 🔗 [채용 페이지 바로가기](https://velopers.kr/jobs/75129)
+### 2. [에이에스엠엘(ASML)] Senior Security Risk Specialist - Korea
+- **플랫폼**: 랠릿 | **경력**: 미확인 | **마감**: 상시채용
+- 🔗 [채용 페이지 바로가기](https://www.rallit.com/positions/15181)
 
 ### 3. [아이앤씨기술] 보안 장비 엔지니어
 - **플랫폼**: 직행(zighang) | **경력**: 7년 이상 | **마감**: 2026-12-25
