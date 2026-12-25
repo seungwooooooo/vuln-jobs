@@ -2,17 +2,15 @@
 
 | 전체 공고 | 신규 | 마감 임박 | 웹 대시보드 |
 | :---: | :---: | :---: | :---: |
-| **1,778건** | **43건** | **120건** | [웹 대시보드 열기](https://seungwooooooo.github.io/vuln-jobs/) |
+| **1,753건** | **42건** | **141건** | [웹 대시보드 열기](https://seungwooooooo.github.io/vuln-jobs/) |
 
-> 검증 1,006 · 미검증 103 · 기타(간접 근거) 669 (TITLE_ONLY 99건 포함)
+> ⚠️ 이번 배포는 **2026-12-24 수집분 마감 정리 빌드**입니다 — 아래 '신규'는 **12/24 수집 신규 확인분**이며, 2026-12-25 순수 신규 수집분이 아닙니다.
+
+> 검증 995 · 미검증 103 · 기타(간접 근거) 655 (TITLE_ONLY 99건 포함)
 
 ---
 
 ## 🎯 핵심 취약점 진단 추천 공고
-
-### [컴투스플랫폼] (플랫폼) 기술보안 담당자 (웹 취약점 진단 / 보안성 검토) (2년 이상)
-- **플랫폼**: `Velopers` | **경력**: 미확인 | **지역**: 본문 참조 | **마감**: `상시채용`
-- 👉 **[공고 바로가기](https://velopers.kr/jobs/46268)**
 
 ### [지란지교에스앤씨] 모의해킹/프리세일즈 엔지니어 (XBOW · StealthMole)
 - **플랫폼**: `직행(zighang)` | **경력**: 3년 이상 | **지역**: 서울 | **마감**: `2027-01-26`
@@ -28,12 +26,12 @@
 
 ---
 
-## 🔥 오늘 신규 등록 공고 (43건)
+## 🔥 신규 등록 공고 (42건 — 12/24 수집분)
 
 | 기업명 | 공고 제목 | 플랫폼 | 마감일 | 링크 |
 | :--- | :--- | :---: | :---: | :---: |
-| **컴투스플랫폼** | (플랫폼) 기술보안 담당자 (웹 취약점 진단 / 보안성 검토) (2년... | `Velopers` | 상시채용 | [상세보기](https://velopers.kr/jobs/46268) |
-| **뱅크샐러드** | Security Engineer (보안 엔지니어) | `Velopers` | 상시채용 | [상세보기](https://velopers.kr/jobs/76242) |
+| **뱅크샐러드** | Security Engineer (보안 엔지니어) | `원티드` | 상시채용 | [상세보기](https://www.wanted.co.kr/wd/404907) |
+| **TVING** | [티빙] 클라우드 보안(Cloud Security) 경력채용 | `Velopers` | 2027-01-17 | [상세보기](https://velopers.kr/jobs/77239) |
 | **하이브(HYBE)** | Security Engineering Lead (인프라보안 팀장) | `원티드` | 상시채용 | [상세보기](https://www.wanted.co.kr/wd/405034) |
 | **케이비핀테크** | 보안 엔지니어 리더급 (AWS, IAM, 엔드포인트 보안) | `원티드` | 상시채용 | [상세보기](https://www.wanted.co.kr/wd/404921) |
 | **자비스앤빌런즈(삼쩜삼)** | 개인정보보호 담당자 | `원티드` | 상시채용 | [상세보기](https://www.wanted.co.kr/wd/404906) |
@@ -69,15 +67,15 @@
 | **파인더갭** | 취약점 운영 프로그램 PM(10년이상) | `직행(zighang)` | `2026-12-25` | [상세보기](https://zighang.com/recruitment/4d86e39b-9fac-495d-bc4f-a2be63b7843e) |
 | **파인더갭** | [경력] 취약점 대응 매니저(2년 이상) | `직행(zighang)` | `2026-12-25` | [상세보기](https://zighang.com/recruitment/2674decf-26e9-4048-b6ba-26a4a35c4180) |
 | **대진정보통신** | PIA자격/개인정보보호컨설팅(4~7년) | `점핏` | `2026-12-26` | [상세보기](https://jumpit.saramin.co.kr/position/55665619) |
+| **현대오토에버** | [Tech] Infra Security Engineer - 퍼블릭클라... | `리멤버` | `2026-12-28` | [상세보기](https://career.rememberapp.co.kr/job/posting/354883) |
 | **에스에이정보기술** | IT 네트워크 보안 엔지니어(신입직) | `직행(zighang)` | `2026-12-26` | [상세보기](https://zighang.com/recruitment/462390ce-5f34-4783-8c4f-90c07a94e177) |
-| **대원씨앤씨** | [영등포] IT 보안 관제 프로젝트 | `직행(zighang)` | `2026-12-24` | [상세보기](https://zighang.com/recruitment/a1e0920c-ac90-4c99-88b4-d8eb1f6560a5) |
 | **이한정보** | 보안솔루션 엔지니어 채용 | `직행(zighang)` | `2026-12-27` | [상세보기](https://zighang.com/recruitment/45765f57-1ec3-48e5-a4f5-6c3893952df8) |
 | **아이앤씨기술** | 보안 장비 엔지니어 | `직행(zighang)` | `2026-12-25` | [상세보기](https://zighang.com/recruitment/45f63975-49e0-4c7c-a848-969c4c5e4653) |
 | **(주)한빛자산관리대부** | [논현] 정보보호팀 신입/경력사원 모집 | `사람인` | `2026-12-27` | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55418010) |
 | **콜마비앤에이치(주)** | 콜마비앤에이치 IT인프라·정보보안 경력 채용 | `사람인` | `2026-12-27` | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55869203) |
-| **현대이지웰** | IT 개발 및 보안 담당자 채용 | `직행(zighang)` | `2026-12-24` | [상세보기](https://zighang.com/recruitment/f2d65579-2238-40d0-bf89-6dccb5b734d0) |
 | **넷마블** | 취약점 진단 및 모의해킹 담당자 | `직행(zighang)` | `2026-12-25` | [상세보기](https://zighang.com/recruitment/3b8d6aab-932c-4e83-933a-bf2a2920b697) |
 | **세종사이버대학교** | 세종사이버대학교 수업조교 채용 공고(대학원 정보보호학과) | `사람인` | `2026-12-27` | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55830519) |
 | **(주)써니즈** | [써니즈] 정보보안 컨설턴트 리더(파트장/팀장급) 경력 3~10년 | `사람인` | `2026-12-25` | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55808681) |
+| **현대오토에버(주)** | Infra Security Engineer - 퍼블릭클라우드 보안 T... | `사람인` | `2026-12-28` | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55769789) |
 | **(주)터닝포인트에이치알** | [대기업] 사이버 공격 보안 엔지니어 | `사람인` | `2026-12-26` | [상세보기](https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55877108) |
-| **(주)한국정보보호경영연구소** | [한국정보보호경영영연구소] 모의해킹 경력 채용 | `직행(zighang)` | `2026-12-27` | [상세보기](https://zighang.com/recruitment/a9a1b096-353a-4d5d-b14d-0141d20a6e15) |
+| **케이비증권(주)** | 정보보호부 경력직(연봉계약직) 채용 | `인크루트` | `2026-12-28` | [상세보기](https://job.incruit.com/jobdb_info/jobpost.asp?job=2612220000210) |
