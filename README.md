@@ -2,7 +2,7 @@
 
 | 전체 공고 | 신규 | 마감 임박 | 웹 대시보드 |
 | :---: | :---: | :---: | :---: |
-| **1,726건** | **17건** | **124건** | [웹 대시보드 열기](https://seungwooooooo.github.io/vuln-jobs/) |
+| **1,726건** | **18건** | **124건** | [웹 대시보드 열기](https://seungwooooooo.github.io/vuln-jobs/) |
 
 > 검증 999 · 미검증 99 · 기타(간접 근거) 628 (TITLE_ONLY 96건 포함)
 
@@ -32,11 +32,12 @@
 
 ---
 
-## 🔥 오늘 신규 등록 공고 (17건)
+## 🔥 오늘 신규 등록 공고 (18건)
 
 | 기업명 | 공고 제목 | 플랫폼 | 마감일 | 링크 |
 | :--- | :--- | :---: | :---: | :---: |
 | **파인더갭** | 보안 취약점 검증 엔지니어(4년이상) | `직행(zighang)` | 2026-12-31 | [상세보기](https://zighang.com/recruitment/0477d49f-2186-47a0-ba36-72e11839e814) |
+| **빗썸** | [빗썸] 보안정책 | `직행(zighang)` | 2027-01-10 | [상세보기](https://zighang.com/recruitment/b73ab80f-63f2-497b-bd2a-05778df99866) |
 | **넷마블** | 보안 정책 담당자 | `직행(zighang)` | 상시채용 | [상세보기](https://zighang.com/recruitment/c4e8e045-7ed9-4a70-af75-a45bba0a1824) |
 | **넷마블** | 게임 보안 분석가 | `직행(zighang)` | 상시채용 | [상세보기](https://zighang.com/recruitment/fad8decb-2abe-4559-bd55-6e28a7b9fc00) |
 | **LG유플러스** | [정보보안센터] 보안사업지원TF 리더 경력채용 | `직행(zighang)` | 2027-01-06 | [상세보기](https://zighang.com/recruitment/58bc90d1-b76b-4d61-9bb3-8cb935ffc86e) |
